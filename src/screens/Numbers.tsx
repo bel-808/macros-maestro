@@ -131,12 +131,12 @@ function HideNumbers({ state, update }: Pick<ScreenProps, 'state' | 'update'>) {
   )
 }
 
-function Clear({ update, go }: ScreenProps) {
+function Clear({ state, update, go }: ScreenProps) {
   const [sure, setSure] = useState(false)
   if (!sure) return <button className="link" onClick={() => setSure(true)}>Clear everything I’ve entered</button>
   return (
     <div className="panel stack" role="group" aria-label="Clear everything">
-      <p>This removes your fridge, numbers, foods to avoid, meals and notes from this device. You can’t undo it.</p>
+      <p>This removes your fridge, numbers, foods to avoid, meals and notes from this device{state.sync && ' and your account'}. You can’t undo it.</p>
       <div className="two">
         <button className="second" onClick={() => setSure(false)}>Keep it</button>
         <button className="second" onClick={() => { update(EMPTY); go('welcome') }}>Clear it all</button>

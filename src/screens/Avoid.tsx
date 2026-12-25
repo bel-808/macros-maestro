@@ -1,6 +1,7 @@
 import { useState } from 'react'
-import { AVOID_GROUPS, AVOIDABLE_FOODS, avoidLabel, avoidOne, isAvoided } from '../engine/avoid'
+import { AVOID_GROUPS, AVOIDABLE_FOODS, avoidLabel, avoidOne } from '../engine/avoid'
 import { unknownAvoid } from '../state'
+import { withoutAvoided } from '../sync/merge'
 import { Foot, Title } from '../ui/bits'
 import type { ScreenProps } from './shared'
 
@@ -9,8 +10,7 @@ export function Avoid({ state, update, go }: ScreenProps) {
   const [message, setMessage] = useState('')
 
   function set(next: string[]) {
-    // A meal that was picked earlier must not slip past a new setting.
-    const kept = meals.filter((m) => !m.lines.some((l) => isAvoided(l.ingredientId, next)))
+    const { meals: kept } = withoutAvoided({ meals, avoid: next })
     const dropped = meals.length - kept.length
     update({ avoid: next, meals: kept })
     setMessage(dropped ? `I took ${dropped} picked meal${dropped === 1 ? '' : 's'} off your list, because of this change.` : '')
@@ -23,6 +23,7 @@ export function Avoid({ state, update, go }: ScreenProps) {
     <>
       <div className="body">
         <Title>Anything you don’t eat?</Title>
+        {state.askAvoid && <p className="panel warn"><b>Your foods to avoid are not on this device.</b> Add them before choosing a meal.</p>}
         <p>I’ll leave out every recipe and shopping item that has it.</p>
         <div className="chips">
           {AVOID_GROUPS.map((g) => (
@@ -52,8 +53,8 @@ export function Avoid({ state, update, go }: ScreenProps) {
         </div>
       </div>
       <Foot>
-        <button className="cta" onClick={() => { update({ setUp: true }); go('goal') }}>
-          {state.setUp ? 'Save' : avoid.length ? 'Next: what matters today' : 'No, I eat everything'}
+        <button className="cta" onClick={() => { update({ setUp: true, askAvoid: false }); go('goal') }}>
+          {state.setUp && !state.askAvoid ? 'Save' : avoid.length ? 'Next: what matters today' : 'No, I eat everything'}
         </button>
       </Foot>
     </>

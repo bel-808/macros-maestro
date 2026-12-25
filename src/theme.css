@@ -133,3 +133,8 @@ details > div { padding: 0 16px 16px; display: grid; gap: 10px; }
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* Accounts. The button follows Google's rules: white, their mark, their words. */
+.google { min-height: 54px; width: 100%; border-radius: 16px; background: #fff; color: #1f1f1f; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 12px; }
+label.switch:has(span) { align-items: flex-start; font-weight: 400; font-size: 15px; line-height: 1.45; }
+.link.centre { text-align: center; }
