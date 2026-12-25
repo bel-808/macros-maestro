@@ -1,0 +1,1951 @@
+[
+  {
+    "id": "broccoli",
+    "name": "Broccoli",
+    "aliases": [],
+    "state": "raw",
+    "per100g": {
+      "kcal": 34.0,
+      "protein": 2.82,
+      "carbs": 6.64,
+      "fat": 0.37,
+      "fibre": 2.6
+    },
+    "allergens": [],
+    "allergenCheckLabel": false,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 170379,
+      "description": "Broccoli, raw",
+      "url": "https://fdc.nal.usda.gov/food-details/170379/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    }
+  },
+  {
+    "id": "cauliflower",
+    "name": "Cauliflower",
+    "aliases": [],
+    "state": "raw",
+    "per100g": {
+      "kcal": 25.0,
+      "protein": 1.92,
+      "carbs": 4.97,
+      "fat": 0.28,
+      "fibre": 2.0
+    },
+    "allergens": [],
+    "allergenCheckLabel": false,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 169986,
+      "description": "Cauliflower, raw",
+      "url": "https://fdc.nal.usda.gov/food-details/169986/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    }
+  },
+  {
+    "id": "spinach",
+    "name": "Spinach",
+    "aliases": [],
+    "state": "raw",
+    "per100g": {
+      "kcal": 23.0,
+      "protein": 2.86,
+      "carbs": 3.63,
+      "fat": 0.39,
+      "fibre": 2.2
+    },
+    "allergens": [],
+    "allergenCheckLabel": false,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 168462,
+      "description": "Spinach, raw",
+      "url": "https://fdc.nal.usda.gov/food-details/168462/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    },
+    "note": "Mature or baby leaves. Local bayam is a different plant."
+  },
+  {
+    "id": "kai-lan",
+    "name": "Kai lan",
+    "aliases": [
+      "chinese broccoli",
+      "gai lan"
+    ],
+    "state": "raw",
+    "per100g": {
+      "kcal": 26.0,
+      "protein": 1.2,
+      "carbs": 4.67,
+      "fat": 0.76,
+      "fibre": 2.6
+    },
+    "allergens": [],
+    "allergenCheckLabel": false,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 169404,
+      "description": "Broccoli, chinese, raw",
+      "url": "https://fdc.nal.usda.gov/food-details/169404/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    }
+  },
+  {
+    "id": "chye-sim",
+    "name": "Chye sim",
+    "aliases": [
+      "choy sum",
+      "cai xin"
+    ],
+    "state": "raw",
+    "per100g": {
+      "kcal": 13.0,
+      "protein": 1.5,
+      "carbs": 2.18,
+      "fat": 0.2,
+      "fibre": 1.0
+    },
+    "allergens": [],
+    "allergenCheckLabel": false,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": true,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 170390,
+      "description": "Cabbage, chinese (pak-choi), raw",
+      "url": "https://fdc.nal.usda.gov/food-details/170390/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    },
+    "note": "No US record for chye sim. Pak choi is the closest leafy relative."
+  },
+  {
+    "id": "cabbage",
+    "name": "Cabbage",
+    "aliases": [],
+    "state": "raw",
+    "per100g": {
+      "kcal": 25.0,
+      "protein": 1.28,
+      "carbs": 5.8,
+      "fat": 0.1,
+      "fibre": 2.5
+    },
+    "allergens": [],
+    "allergenCheckLabel": false,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 169975,
+      "description": "Cabbage, raw",
+      "url": "https://fdc.nal.usda.gov/food-details/169975/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    }
+  },
+  {
+    "id": "carrot",
+    "name": "Carrot",
+    "aliases": [],
+    "state": "raw",
+    "per100g": {
+      "kcal": 41.0,
+      "protein": 0.93,
+      "carbs": 9.58,
+      "fat": 0.24,
+      "fibre": 2.8
+    },
+    "allergens": [],
+    "allergenCheckLabel": false,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 170393,
+      "description": "Carrots, raw",
+      "url": "https://fdc.nal.usda.gov/food-details/170393/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    }
+  },
+  {
+    "id": "cucumber",
+    "name": "Cucumber",
+    "aliases": [],
+    "state": "raw",
+    "per100g": {
+      "kcal": 15.0,
+      "protein": 0.65,
+      "carbs": 3.63,
+      "fat": 0.11,
+      "fibre": 0.5
+    },
+    "allergens": [],
+    "allergenCheckLabel": false,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 168409,
+      "description": "Cucumber, with peel, raw",
+      "url": "https://fdc.nal.usda.gov/food-details/168409/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    },
+    "note": "With peel."
+  },
+  {
+    "id": "tomato",
+    "name": "Tomato",
+    "aliases": [],
+    "state": "raw",
+    "per100g": {
+      "kcal": 18.0,
+      "protein": 0.88,
+      "carbs": 3.89,
+      "fat": 0.2,
+      "fibre": 1.2
+    },
+    "allergens": [],
+    "allergenCheckLabel": false,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 170457,
+      "description": "Tomatoes, red, ripe, raw, year round average",
+      "url": "https://fdc.nal.usda.gov/food-details/170457/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    }
+  },
+  {
+    "id": "capsicum",
+    "name": "Capsicum, red",
+    "aliases": [
+      "bell pepper"
+    ],
+    "state": "raw",
+    "per100g": {
+      "kcal": 26.0,
+      "protein": 0.99,
+      "carbs": 6.03,
+      "fat": 0.3,
+      "fibre": 2.1
+    },
+    "allergens": [],
+    "allergenCheckLabel": false,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 170108,
+      "description": "Peppers, sweet, red, raw",
+      "url": "https://fdc.nal.usda.gov/food-details/170108/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    },
+    "note": "Green capsicum is slightly lower in sugar."
+  },
+  {
+    "id": "mushrooms",
+    "name": "White button mushrooms",
+    "aliases": [
+      "button mushrooms"
+    ],
+    "state": "raw",
+    "per100g": {
+      "kcal": 22.0,
+      "protein": 3.09,
+      "carbs": 3.26,
+      "fat": 0.34,
+      "fibre": 1.0
+    },
+    "allergens": [],
+    "allergenCheckLabel": false,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 169251,
+      "description": "Mushrooms, white, raw",
+      "url": "https://fdc.nal.usda.gov/food-details/169251/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    }
+  },
+  {
+    "id": "french-beans",
+    "name": "French beans",
+    "aliases": [
+      "green beans"
+    ],
+    "state": "raw",
+    "per100g": {
+      "kcal": 31.0,
+      "protein": 1.83,
+      "carbs": 6.97,
+      "fat": 0.22,
+      "fibre": 2.7
+    },
+    "allergens": [],
+    "allergenCheckLabel": false,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 169961,
+      "description": "Beans, snap, green, raw",
+      "url": "https://fdc.nal.usda.gov/food-details/169961/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    }
+  },
+  {
+    "id": "sweet-potato",
+    "name": "Sweet potato",
+    "aliases": [],
+    "state": "raw",
+    "per100g": {
+      "kcal": 86.0,
+      "protein": 1.57,
+      "carbs": 20.1,
+      "fat": 0.05,
+      "fibre": 3.0
+    },
+    "allergens": [],
+    "allergenCheckLabel": false,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 168482,
+      "description": "Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)",
+      "url": "https://fdc.nal.usda.gov/food-details/168482/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    }
+  },
+  {
+    "id": "potato",
+    "name": "Potato",
+    "aliases": [],
+    "state": "raw",
+    "per100g": {
+      "kcal": 77.0,
+      "protein": 2.05,
+      "carbs": 17.5,
+      "fat": 0.09,
+      "fibre": 2.1
+    },
+    "allergens": [],
+    "allergenCheckLabel": false,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 170026,
+      "description": "Potatoes, flesh and skin, raw",
+      "url": "https://fdc.nal.usda.gov/food-details/170026/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    },
+    "note": "With skin."
+  },
+  {
+    "id": "banana",
+    "name": "Banana",
+    "aliases": [],
+    "state": "raw",
+    "per100g": {
+      "kcal": 89.0,
+      "protein": 1.09,
+      "carbs": 22.8,
+      "fat": 0.33,
+      "fibre": 2.6
+    },
+    "allergens": [],
+    "allergenCheckLabel": false,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 173944,
+      "description": "Bananas, raw",
+      "url": "https://fdc.nal.usda.gov/food-details/173944/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    },
+    "note": "Peeled weight."
+  },
+  {
+    "id": "avocado",
+    "name": "Avocado",
+    "aliases": [],
+    "state": "raw",
+    "per100g": {
+      "kcal": 160,
+      "protein": 2.0,
+      "carbs": 8.53,
+      "fat": 14.7,
+      "fibre": 6.7
+    },
+    "allergens": [],
+    "allergenCheckLabel": false,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 171705,
+      "description": "Avocados, raw, all commercial varieties",
+      "url": "https://fdc.nal.usda.gov/food-details/171705/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    },
+    "note": "Flesh only."
+  },
+  {
+    "id": "onion",
+    "name": "Onion",
+    "aliases": [],
+    "state": "raw",
+    "per100g": {
+      "kcal": 40.0,
+      "protein": 1.1,
+      "carbs": 9.34,
+      "fat": 0.1,
+      "fibre": 1.7
+    },
+    "allergens": [],
+    "allergenCheckLabel": false,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": true,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 170000,
+      "description": "Onions, raw",
+      "url": "https://fdc.nal.usda.gov/food-details/170000/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    }
+  },
+  {
+    "id": "garlic",
+    "name": "Garlic",
+    "aliases": [],
+    "state": "raw",
+    "per100g": {
+      "kcal": 149,
+      "protein": 6.36,
+      "carbs": 33.1,
+      "fat": 0.5,
+      "fibre": 2.1
+    },
+    "allergens": [],
+    "allergenCheckLabel": false,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": true,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 169230,
+      "description": "Garlic, raw",
+      "url": "https://fdc.nal.usda.gov/food-details/169230/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    }
+  },
+  {
+    "id": "ginger",
+    "name": "Ginger",
+    "aliases": [],
+    "state": "raw",
+    "per100g": {
+      "kcal": 80.0,
+      "protein": 1.82,
+      "carbs": 17.8,
+      "fat": 0.75,
+      "fibre": 2.0
+    },
+    "allergens": [],
+    "allergenCheckLabel": false,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": true,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 169231,
+      "description": "Ginger root, raw",
+      "url": "https://fdc.nal.usda.gov/food-details/169231/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    }
+  },
+  {
+    "id": "spring-onion",
+    "name": "Spring onion",
+    "aliases": [
+      "scallion"
+    ],
+    "state": "raw",
+    "per100g": {
+      "kcal": 32.0,
+      "protein": 1.83,
+      "carbs": 7.34,
+      "fat": 0.19,
+      "fibre": 2.6
+    },
+    "allergens": [],
+    "allergenCheckLabel": false,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 170005,
+      "description": "Onions, spring or scallions (includes tops and bulb), raw",
+      "url": "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    }
+  },
+  {
+    "id": "chicken-breast",
+    "name": "Chicken breast, skinless",
+    "aliases": [],
+    "state": "raw",
+    "per100g": {
+      "kcal": 120,
+      "protein": 22.5,
+      "carbs": 0.0,
+      "fat": 2.62,
+      "fibre": 0.0
+    },
+    "allergens": [],
+    "allergenCheckLabel": false,
+    "dietTags": [
+      "meat"
+    ],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 171077,
+      "description": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+      "url": "https://fdc.nal.usda.gov/food-details/171077/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    },
+    "note": "Plain, not marinated or injected with solution."
+  },
+  {
+    "id": "chicken-thigh",
+    "name": "Chicken thigh, boneless and skinless",
+    "aliases": [],
+    "state": "raw",
+    "per100g": {
+      "kcal": 121,
+      "protein": 19.7,
+      "carbs": 0.0,
+      "fat": 4.12,
+      "fibre": 0.0
+    },
+    "allergens": [],
+    "allergenCheckLabel": false,
+    "dietTags": [
+      "meat"
+    ],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 173627,
+      "description": "Chicken, broilers or fryers, dark meat, thigh, meat only, raw",
+      "url": "https://fdc.nal.usda.gov/food-details/173627/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    },
+    "note": "Plain, not marinated."
+  },
+  {
+    "id": "minced-chicken",
+    "name": "Minced chicken",
+    "aliases": [],
+    "state": "raw",
+    "per100g": {
+      "kcal": 143,
+      "protein": 17.4,
+      "carbs": 0.04,
+      "fat": 8.1,
+      "fibre": 0.0
+    },
+    "allergens": [],
+    "allergenCheckLabel": true,
+    "dietTags": [
+      "meat"
+    ],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 171116,
+      "description": "Chicken, ground, raw",
+      "url": "https://fdc.nal.usda.gov/food-details/171116/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    },
+    "note": "About 8% fat. Fat level varies by shop."
+  },
+  {
+    "id": "lean-pork",
+    "name": "Lean pork loin",
+    "aliases": [],
+    "state": "raw",
+    "per100g": {
+      "kcal": 127,
+      "protein": 22.4,
+      "carbs": 0.0,
+      "fat": 3.42,
+      "fibre": 0.0
+    },
+    "allergens": [],
+    "allergenCheckLabel": false,
+    "dietTags": [
+      "pork",
+      "meat"
+    ],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 168251,
+      "description": "Pork, fresh, loin, top loin (chops), boneless, separable lean only, raw",
+      "url": "https://fdc.nal.usda.gov/food-details/168251/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    },
+    "note": "Visible fat trimmed off."
+  },
+  {
+    "id": "lean-minced-pork",
+    "name": "Minced pork, about 16% fat",
+    "aliases": [],
+    "state": "raw",
+    "per100g": {
+      "kcal": 218,
+      "protein": 18.0,
+      "carbs": 0.44,
+      "fat": 16.0,
+      "fibre": 0.0
+    },
+    "allergens": [],
+    "allergenCheckLabel": true,
+    "dietTags": [
+      "pork",
+      "meat"
+    ],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 168372,
+      "description": "Pork, ground, 84% lean / 16% fat, raw",
+      "url": "https://fdc.nal.usda.gov/food-details/168372/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    },
+    "note": "US data has 4%, 16% or fattier. 16% is used so that calories are not understated. Leaner mince will be lower."
+  },
+  {
+    "id": "lean-beef",
+    "name": "Lean beef, sirloin",
+    "aliases": [],
+    "state": "raw",
+    "per100g": {
+      "kcal": 131,
+      "protein": 22.1,
+      "carbs": 0.0,
+      "fat": 4.08,
+      "fibre": 0.0
+    },
+    "allergens": [],
+    "allergenCheckLabel": false,
+    "dietTags": [
+      "meat"
+    ],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 174055,
+      "description": "Beef, top sirloin, steak, separable lean only, trimmed to 1/8\" fat, all grades, raw",
+      "url": "https://fdc.nal.usda.gov/food-details/174055/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    },
+    "note": "Visible fat trimmed off."
+  },
+  {
+    "id": "lean-minced-beef",
+    "name": "Lean minced beef, 10% fat",
+    "aliases": [],
+    "state": "raw",
+    "per100g": {
+      "kcal": 176,
+      "protein": 20.0,
+      "carbs": 0.0,
+      "fat": 10.0,
+      "fibre": 0.0
+    },
+    "allergens": [],
+    "allergenCheckLabel": true,
+    "dietTags": [
+      "meat"
+    ],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 174030,
+      "description": "Beef, ground, 90% lean meat / 10% fat, raw",
+      "url": "https://fdc.nal.usda.gov/food-details/174030/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    }
+  },
+  {
+    "id": "salmon-fillet",
+    "name": "Salmon fillet, farmed",
+    "aliases": [],
+    "state": "raw",
+    "per100g": {
+      "kcal": 208,
+      "protein": 20.4,
+      "carbs": 0.0,
+      "fat": 13.4,
+      "fibre": 0.0
+    },
+    "allergens": [
+      "fish"
+    ],
+    "allergenCheckLabel": false,
+    "dietTags": [
+      "seafood"
+    ],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 175167,
+      "description": "Fish, salmon, Atlantic, farmed, raw",
+      "url": "https://fdc.nal.usda.gov/food-details/175167/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    }
+  },
+  {
+    "id": "white-fish-fillet",
+    "name": "White fish fillet, such as snapper",
+    "aliases": [
+      "snapper"
+    ],
+    "state": "raw",
+    "per100g": {
+      "kcal": 100,
+      "protein": 20.5,
+      "carbs": 0.0,
+      "fat": 1.34,
+      "fibre": 0.0
+    },
+    "allergens": [
+      "fish"
+    ],
+    "allergenCheckLabel": false,
+    "dietTags": [
+      "seafood"
+    ],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": true,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 173698,
+      "description": "Fish, snapper, mixed species, raw",
+      "url": "https://fdc.nal.usda.gov/food-details/173698/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    },
+    "note": "Snapper record. Other white fish differ by species."
+  },
+  {
+    "id": "mackerel",
+    "name": "Mackerel (batang)",
+    "aliases": [
+      "batang",
+      "tenggiri"
+    ],
+    "state": "raw",
+    "per100g": {
+      "kcal": 139,
+      "protein": 19.3,
+      "carbs": 0.0,
+      "fat": 6.3,
+      "fibre": 0.0
+    },
+    "allergens": [
+      "fish"
+    ],
+    "allergenCheckLabel": false,
+    "dietTags": [
+      "seafood"
+    ],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": true,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 173673,
+      "description": "Fish, mackerel, spanish, raw",
+      "url": "https://fdc.nal.usda.gov/food-details/173673/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    },
+    "note": "Closest US relative is Spanish mackerel."
+  },
+  {
+    "id": "prawns",
+    "name": "Prawns, peeled",
+    "aliases": [
+      "shrimp"
+    ],
+    "state": "raw",
+    "per100g": {
+      "kcal": 85.0,
+      "protein": 20.1,
+      "carbs": 0.0,
+      "fat": 0.51,
+      "fibre": null
+    },
+    "allergens": [
+      "crustacean",
+      "sulphite"
+    ],
+    "allergenCheckLabel": true,
+    "dietTags": [
+      "seafood"
+    ],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 175179,
+      "description": "Crustaceans, shrimp, raw",
+      "url": "https://fdc.nal.usda.gov/food-details/175179/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    },
+    "note": "Some prawns are treated with sulphites, so they are tagged. Frozen prawns with added water are lower in protein."
+  },
+  {
+    "id": "eggs",
+    "name": "Eggs",
+    "aliases": [],
+    "state": "raw",
+    "per100g": {
+      "kcal": 143,
+      "protein": 12.6,
+      "carbs": 0.72,
+      "fat": 9.51,
+      "fibre": 0.0
+    },
+    "allergens": [
+      "egg"
+    ],
+    "allergenCheckLabel": false,
+    "dietTags": [
+      "animal"
+    ],
+    "staple": false,
+    "askAtSetup": true,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 171287,
+      "description": "Egg, whole, raw, fresh",
+      "url": "https://fdc.nal.usda.gov/food-details/171287/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    },
+    "note": "Without shell. One large egg is 50 g in the US record.",
+    "gramsPerPiece": 50
+  },
+  {
+    "id": "liquid-egg-whites",
+    "name": "Liquid egg whites",
+    "aliases": [],
+    "state": "as sold",
+    "per100g": {
+      "kcal": 48.0,
+      "protein": 10.2,
+      "carbs": 1.04,
+      "fat": 0.0,
+      "fibre": 0.0
+    },
+    "allergens": [
+      "egg"
+    ],
+    "allergenCheckLabel": true,
+    "dietTags": [
+      "animal"
+    ],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 172203,
+      "description": "Egg, white, raw, frozen, pasteurized",
+      "url": "https://fdc.nal.usda.gov/food-details/172203/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    }
+  },
+  {
+    "id": "firm-tofu",
+    "name": "Firm tofu (tau kwa)",
+    "aliases": [
+      "tau kwa"
+    ],
+    "state": "as sold",
+    "per100g": {
+      "kcal": 144,
+      "protein": 17.3,
+      "carbs": 2.78,
+      "fat": 8.72,
+      "fibre": 2.3
+    },
+    "allergens": [
+      "soy"
+    ],
+    "allergenCheckLabel": true,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 172475,
+      "description": "Tofu, raw, firm, prepared with calcium sulfate",
+      "url": "https://fdc.nal.usda.gov/food-details/172475/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    },
+    "note": "Brands vary widely: other US firm tofu records are 78 to 88 kcal per 100 g."
+  },
+  {
+    "id": "silken-tofu",
+    "name": "Silken tofu",
+    "aliases": [],
+    "state": "as sold",
+    "per100g": {
+      "kcal": 55.0,
+      "protein": 4.8,
+      "carbs": 2.9,
+      "fat": 2.7,
+      "fibre": 0.1
+    },
+    "allergens": [
+      "soy"
+    ],
+    "allergenCheckLabel": true,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 174292,
+      "description": "MORI-NU, Tofu, silken, soft",
+      "url": "https://fdc.nal.usda.gov/food-details/174292/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    },
+    "note": "Egg tofu is a different food and contains egg."
+  },
+  {
+    "id": "tempeh",
+    "name": "Tempeh",
+    "aliases": [],
+    "state": "as sold",
+    "per100g": {
+      "kcal": 192,
+      "protein": 20.3,
+      "carbs": 7.64,
+      "fat": 10.8,
+      "fibre": null
+    },
+    "allergens": [
+      "soy"
+    ],
+    "allergenCheckLabel": true,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 174272,
+      "description": "Tempeh",
+      "url": "https://fdc.nal.usda.gov/food-details/174272/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    },
+    "note": "Some brands add grains."
+  },
+  {
+    "id": "greek-yoghurt",
+    "name": "Greek yoghurt, plain, low-fat",
+    "aliases": [],
+    "state": "as sold",
+    "per100g": {
+      "kcal": 73.0,
+      "protein": 9.95,
+      "carbs": 3.94,
+      "fat": 1.92,
+      "fibre": 0.0
+    },
+    "allergens": [
+      "milk"
+    ],
+    "allergenCheckLabel": true,
+    "dietTags": [
+      "animal"
+    ],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 170903,
+      "description": "Yogurt, Greek, plain, lowfat",
+      "url": "https://fdc.nal.usda.gov/food-details/170903/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    }
+  },
+  {
+    "id": "low-fat-milk",
+    "name": "Low-fat milk",
+    "aliases": [],
+    "state": "as sold",
+    "per100g": {
+      "kcal": 42.0,
+      "protein": 3.37,
+      "carbs": 4.99,
+      "fat": 0.97,
+      "fibre": 0.0
+    },
+    "allergens": [
+      "milk"
+    ],
+    "allergenCheckLabel": true,
+    "dietTags": [
+      "animal"
+    ],
+    "staple": false,
+    "askAtSetup": true,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 170872,
+      "description": "Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D",
+      "url": "https://fdc.nal.usda.gov/food-details/170872/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    },
+    "note": "1% fat."
+  },
+  {
+    "id": "soy-milk",
+    "name": "Unsweetened soy milk",
+    "aliases": [],
+    "state": "as sold",
+    "per100g": {
+      "kcal": 33.0,
+      "protein": 2.86,
+      "carbs": 1.74,
+      "fat": 1.61,
+      "fibre": 0.5
+    },
+    "allergens": [
+      "soy"
+    ],
+    "allergenCheckLabel": true,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 175215,
+      "description": "Soymilk (all flavors), unsweetened, with added calcium, vitamins A and D",
+      "url": "https://fdc.nal.usda.gov/food-details/175215/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    }
+  },
+  {
+    "id": "cheese",
+    "name": "Cheddar cheese",
+    "aliases": [],
+    "state": "as sold",
+    "per100g": {
+      "kcal": 410,
+      "protein": 24.2,
+      "carbs": 2.13,
+      "fat": 33.8,
+      "fibre": 0.0
+    },
+    "allergens": [
+      "milk"
+    ],
+    "allergenCheckLabel": true,
+    "dietTags": [
+      "animal"
+    ],
+    "staple": false,
+    "askAtSetup": true,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 170899,
+      "description": "Cheese, cheddar, sharp, sliced",
+      "url": "https://fdc.nal.usda.gov/food-details/170899/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    }
+  },
+  {
+    "id": "jasmine-rice",
+    "name": "Jasmine rice",
+    "aliases": [
+      "white rice"
+    ],
+    "state": "dry",
+    "per100g": {
+      "kcal": 365,
+      "protein": 7.13,
+      "carbs": 80.0,
+      "fat": 0.66,
+      "fibre": 1.3
+    },
+    "allergens": [],
+    "allergenCheckLabel": false,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": true,
+    "closestMatchOnly": true,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 168877,
+      "description": "Rice, white, long-grain, regular, raw, enriched",
+      "url": "https://fdc.nal.usda.gov/food-details/168877/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    },
+    "note": "US long-grain white rice record."
+  },
+  {
+    "id": "brown-rice",
+    "name": "Brown rice",
+    "aliases": [],
+    "state": "dry",
+    "per100g": {
+      "kcal": 367,
+      "protein": 7.54,
+      "carbs": 76.2,
+      "fat": 3.2,
+      "fibre": 3.6
+    },
+    "allergens": [],
+    "allergenCheckLabel": false,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": true,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 169703,
+      "description": "Rice, brown, long-grain, raw (Includes foods for USDA's Food Distribution Program)",
+      "url": "https://fdc.nal.usda.gov/food-details/169703/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    }
+  },
+  {
+    "id": "rolled-oats",
+    "name": "Rolled oats",
+    "aliases": [],
+    "state": "dry",
+    "per100g": {
+      "kcal": 379,
+      "protein": 13.2,
+      "carbs": 67.7,
+      "fat": 6.52,
+      "fibre": 10.1
+    },
+    "allergens": [
+      "gluten"
+    ],
+    "allergenCheckLabel": true,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": true,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 173904,
+      "description": "Cereals, oats, regular and quick, not fortified, dry",
+      "url": "https://fdc.nal.usda.gov/food-details/173904/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    },
+    "note": "Oats are in Singapore's gluten cereal group."
+  },
+  {
+    "id": "wholemeal-bread",
+    "name": "Wholemeal bread",
+    "aliases": [],
+    "state": "as sold",
+    "per100g": {
+      "kcal": 252,
+      "protein": 12.4,
+      "carbs": 42.7,
+      "fat": 3.5,
+      "fibre": 6.0
+    },
+    "allergens": [
+      "gluten",
+      "soy",
+      "milk",
+      "sesame"
+    ],
+    "allergenCheckLabel": true,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": true,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 172688,
+      "description": "Bread, whole-wheat, commercially prepared",
+      "url": "https://fdc.nal.usda.gov/food-details/172688/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    },
+    "note": "Bread often has soy, milk or sesame, so all are tagged until a brand is confirmed."
+  },
+  {
+    "id": "wholemeal-wraps",
+    "name": "Wholemeal wraps",
+    "aliases": [],
+    "state": "as sold",
+    "per100g": {
+      "kcal": 310,
+      "protein": 9.76,
+      "carbs": 45.9,
+      "fat": 9.76,
+      "fibre": 9.8
+    },
+    "allergens": [
+      "gluten",
+      "soy",
+      "milk"
+    ],
+    "allergenCheckLabel": true,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 174081,
+      "description": "Tortillas, ready-to-bake or -fry, whole wheat",
+      "url": "https://fdc.nal.usda.gov/food-details/174081/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    },
+    "note": "Soy and milk are tagged until a brand is confirmed."
+  },
+  {
+    "id": "rice-vermicelli",
+    "name": "Rice vermicelli (bee hoon)",
+    "aliases": [
+      "bee hoon"
+    ],
+    "state": "dry",
+    "per100g": {
+      "kcal": 364,
+      "protein": 5.95,
+      "carbs": 80.2,
+      "fat": 0.56,
+      "fibre": 1.6
+    },
+    "allergens": [],
+    "allergenCheckLabel": true,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": true,
+    "closestMatchOnly": true,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 169742,
+      "description": "Rice noodles, dry",
+      "url": "https://fdc.nal.usda.gov/food-details/169742/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    },
+    "note": "US dry rice noodle record."
+  },
+  {
+    "id": "soba",
+    "name": "Soba",
+    "aliases": [],
+    "state": "dry",
+    "per100g": {
+      "kcal": 336,
+      "protein": 14.4,
+      "carbs": 74.6,
+      "fat": 0.71,
+      "fibre": null
+    },
+    "allergens": [
+      "gluten"
+    ],
+    "allergenCheckLabel": true,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": true,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 168906,
+      "description": "Noodles, japanese, soba, dry",
+      "url": "https://fdc.nal.usda.gov/food-details/168906/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    },
+    "note": "Most soba includes wheat. Fibre is missing from the US record."
+  },
+  {
+    "id": "pasta",
+    "name": "Pasta",
+    "aliases": [],
+    "state": "dry",
+    "per100g": {
+      "kcal": 371,
+      "protein": 13.0,
+      "carbs": 74.7,
+      "fat": 1.51,
+      "fibre": 3.2
+    },
+    "allergens": [
+      "gluten"
+    ],
+    "allergenCheckLabel": true,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": true,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 168927,
+      "description": "Pasta, dry, unenriched",
+      "url": "https://fdc.nal.usda.gov/food-details/168927/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    },
+    "note": "Egg pasta is a different food and contains egg."
+  },
+  {
+    "id": "canned-tuna",
+    "name": "Tuna in water, canned",
+    "aliases": [],
+    "state": "drained",
+    "per100g": {
+      "kcal": 86.0,
+      "protein": 19.4,
+      "carbs": 0.0,
+      "fat": 0.96,
+      "fibre": 0.0
+    },
+    "allergens": [
+      "fish",
+      "soy"
+    ],
+    "allergenCheckLabel": true,
+    "dietTags": [
+      "seafood"
+    ],
+    "staple": false,
+    "askAtSetup": true,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 173709,
+      "description": "Fish, tuna, light, canned in water, drained solids (Includes foods for USDA's Food Distribution Program)",
+      "url": "https://fdc.nal.usda.gov/food-details/173709/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    },
+    "note": "Some brands use broth containing soy, so soy is tagged."
+  },
+  {
+    "id": "chickpeas",
+    "name": "Chickpeas, canned",
+    "aliases": [],
+    "state": "drained",
+    "per100g": {
+      "kcal": 139,
+      "protein": 7.05,
+      "carbs": 22.5,
+      "fat": 2.77,
+      "fibre": 6.4
+    },
+    "allergens": [],
+    "allergenCheckLabel": true,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 173800,
+      "description": "Chickpeas (garbanzo beans, bengal gram), mature seeds, canned, drained solids",
+      "url": "https://fdc.nal.usda.gov/food-details/173800/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    }
+  },
+  {
+    "id": "kidney-beans",
+    "name": "Kidney beans, canned",
+    "aliases": [],
+    "state": "drained",
+    "per100g": {
+      "kcal": 124,
+      "protein": 7.98,
+      "carbs": 21.5,
+      "fat": 1.05,
+      "fibre": 5.5
+    },
+    "allergens": [],
+    "allergenCheckLabel": true,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 174285,
+      "description": "Beans, kidney, red, mature seeds, canned, drained solids",
+      "url": "https://fdc.nal.usda.gov/food-details/174285/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    }
+  },
+  {
+    "id": "lentils",
+    "name": "Lentils, dried",
+    "aliases": [],
+    "state": "dry",
+    "per100g": {
+      "kcal": 352,
+      "protein": 24.6,
+      "carbs": 63.4,
+      "fat": 1.06,
+      "fibre": 10.7
+    },
+    "allergens": [],
+    "allergenCheckLabel": true,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 172420,
+      "description": "Lentils, raw",
+      "url": "https://fdc.nal.usda.gov/food-details/172420/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    }
+  },
+  {
+    "id": "whey-protein",
+    "name": "Whey protein powder",
+    "aliases": [],
+    "state": "dry",
+    "per100g": {
+      "kcal": 352,
+      "protein": 78.1,
+      "carbs": 6.25,
+      "fat": 1.56,
+      "fibre": 3.1
+    },
+    "allergens": [
+      "milk",
+      "soy"
+    ],
+    "allergenCheckLabel": true,
+    "dietTags": [
+      "animal"
+    ],
+    "staple": false,
+    "askAtSetup": true,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 173180,
+      "description": "Beverages, Protein powder whey based",
+      "url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    },
+    "note": "Use the tub's own label where possible. Soy lecithin is common, so soy is tagged."
+  },
+  {
+    "id": "peanut-butter",
+    "name": "Peanut butter",
+    "aliases": [],
+    "state": "as sold",
+    "per100g": {
+      "kcal": 598,
+      "protein": 22.2,
+      "carbs": 22.3,
+      "fat": 51.4,
+      "fibre": 5.0
+    },
+    "allergens": [
+      "peanut"
+    ],
+    "allergenCheckLabel": true,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": true,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 174266,
+      "description": "Peanut butter, smooth style, with salt (Includes foods for USDA's Food Distribution Program)",
+      "url": "https://fdc.nal.usda.gov/food-details/174266/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    }
+  },
+  {
+    "id": "almonds",
+    "name": "Almonds",
+    "aliases": [],
+    "state": "raw",
+    "per100g": {
+      "kcal": 579,
+      "protein": 21.2,
+      "carbs": 21.6,
+      "fat": 49.9,
+      "fibre": 12.5
+    },
+    "allergens": [
+      "tree-nut"
+    ],
+    "allergenCheckLabel": true,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 170567,
+      "description": "Nuts, almonds",
+      "url": "https://fdc.nal.usda.gov/food-details/170567/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    }
+  },
+  {
+    "id": "oyster-sauce",
+    "name": "Oyster sauce",
+    "aliases": [],
+    "state": "as sold",
+    "per100g": {
+      "kcal": 51.0,
+      "protein": 1.35,
+      "carbs": 10.9,
+      "fat": 0.25,
+      "fibre": 0.3
+    },
+    "allergens": [
+      "mollusc",
+      "soy",
+      "gluten"
+    ],
+    "allergenCheckLabel": true,
+    "dietTags": [
+      "seafood"
+    ],
+    "staple": false,
+    "askAtSetup": true,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 174529,
+      "description": "Sauce, oyster, ready-to-serve",
+      "url": "https://fdc.nal.usda.gov/food-details/174529/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    },
+    "note": "Many brands contain soy sauce or wheat, so both are tagged."
+  },
+  {
+    "id": "edamame",
+    "name": "Edamame, shelled",
+    "aliases": [],
+    "state": "frozen",
+    "per100g": {
+      "kcal": 109,
+      "protein": 11.2,
+      "carbs": 7.61,
+      "fat": 4.73,
+      "fibre": 4.8
+    },
+    "allergens": [
+      "soy"
+    ],
+    "allergenCheckLabel": true,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 168410,
+      "description": "Edamame, frozen, unprepared",
+      "url": "https://fdc.nal.usda.gov/food-details/168410/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    }
+  },
+  {
+    "id": "mixed-berries",
+    "name": "Mixed berries",
+    "aliases": [],
+    "state": "frozen",
+    "per100g": {
+      "kcal": 51.0,
+      "protein": 0.42,
+      "carbs": 12.2,
+      "fat": 0.64,
+      "fibre": 2.7
+    },
+    "allergens": [],
+    "allergenCheckLabel": true,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": true,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 173950,
+      "description": "Blueberries, frozen, unsweetened (Includes foods for USDA's Food Distribution Program)",
+      "url": "https://fdc.nal.usda.gov/food-details/173950/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    },
+    "note": "No US record for a mix. Unsweetened blueberries are used."
+  },
+  {
+    "id": "corn-kernels",
+    "name": "Corn kernels",
+    "aliases": [],
+    "state": "frozen",
+    "per100g": {
+      "kcal": 88.0,
+      "protein": 3.02,
+      "carbs": 20.7,
+      "fat": 0.78,
+      "fibre": 2.1
+    },
+    "allergens": [],
+    "allergenCheckLabel": true,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 168398,
+      "description": "Corn, sweet, yellow, frozen, kernels cut off cob, unprepared (Includes foods for USDA's Food Distribution Program)",
+      "url": "https://fdc.nal.usda.gov/food-details/168398/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    }
+  },
+  {
+    "id": "mixed-vegetables",
+    "name": "Mixed vegetables",
+    "aliases": [],
+    "state": "frozen",
+    "per100g": {
+      "kcal": 72.0,
+      "protein": 3.33,
+      "carbs": 13.5,
+      "fat": 0.52,
+      "fibre": 4.0
+    },
+    "allergens": [],
+    "allergenCheckLabel": true,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 170471,
+      "description": "Vegetables, mixed, frozen, unprepared",
+      "url": "https://fdc.nal.usda.gov/food-details/170471/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    }
+  },
+  {
+    "id": "cooking-oil",
+    "name": "Canola oil",
+    "aliases": [
+      "cooking oil"
+    ],
+    "state": "as sold",
+    "per100g": {
+      "kcal": 884,
+      "protein": 0.0,
+      "carbs": 0.0,
+      "fat": 100,
+      "fibre": 0.0
+    },
+    "allergens": [],
+    "allergenCheckLabel": true,
+    "dietTags": [],
+    "staple": true,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 172336,
+      "description": "Oil, canola",
+      "url": "https://fdc.nal.usda.gov/food-details/172336/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    },
+    "note": "One single oil. Blended oils can contain peanut or sesame."
+  },
+  {
+    "id": "salt",
+    "name": "Salt",
+    "aliases": [],
+    "state": "as sold",
+    "per100g": {
+      "kcal": 0.0,
+      "protein": 0.0,
+      "carbs": 0.0,
+      "fat": 0.0,
+      "fibre": 0.0
+    },
+    "allergens": [],
+    "allergenCheckLabel": false,
+    "dietTags": [],
+    "staple": true,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 173468,
+      "description": "Salt, table",
+      "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    }
+  },
+  {
+    "id": "sugar",
+    "name": "White sugar",
+    "aliases": [],
+    "state": "as sold",
+    "per100g": {
+      "kcal": 387,
+      "protein": 0.0,
+      "carbs": 100,
+      "fat": 0.0,
+      "fibre": 0.0
+    },
+    "allergens": [],
+    "allergenCheckLabel": false,
+    "dietTags": [],
+    "staple": true,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 169655,
+      "description": "Sugars, granulated",
+      "url": "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    }
+  },
+  {
+    "id": "black-pepper",
+    "name": "Black pepper",
+    "aliases": [],
+    "state": "as sold",
+    "per100g": {
+      "kcal": 251,
+      "protein": 10.4,
+      "carbs": 64.0,
+      "fat": 3.26,
+      "fibre": 25.3
+    },
+    "allergens": [],
+    "allergenCheckLabel": false,
+    "dietTags": [],
+    "staple": true,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 170931,
+      "description": "Spices, pepper, black",
+      "url": "https://fdc.nal.usda.gov/food-details/170931/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    }
+  },
+  {
+    "id": "curry-powder",
+    "name": "Curry powder",
+    "aliases": [],
+    "state": "dry",
+    "per100g": {
+      "kcal": 325,
+      "protein": 14.3,
+      "carbs": 55.8,
+      "fat": 14.0,
+      "fibre": 53.2
+    },
+    "allergens": [
+      "gluten"
+    ],
+    "allergenCheckLabel": true,
+    "dietTags": [],
+    "staple": false,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 170924,
+      "description": "Spices, curry powder",
+      "url": "https://fdc.nal.usda.gov/food-details/170924/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    },
+    "note": "Blends vary. Gluten is tagged until a brand is confirmed. Many blends contain mustard, which is not one of the app's allergen tags, so ask people with a mustard allergy to read the packet."
+  },
+  {
+    "id": "light-soy-sauce",
+    "name": "Light soy sauce",
+    "aliases": [],
+    "state": "as sold",
+    "per100g": {
+      "kcal": 53.0,
+      "protein": 8.14,
+      "carbs": 4.93,
+      "fat": 0.57,
+      "fibre": 0.8
+    },
+    "allergens": [
+      "soy",
+      "gluten"
+    ],
+    "allergenCheckLabel": true,
+    "dietTags": [],
+    "staple": true,
+    "askAtSetup": false,
+    "closestMatchOnly": false,
+    "source": {
+      "database": "USDA FoodData Central, SR Legacy (April 2018)",
+      "fdcId": 174277,
+      "description": "Soy sauce made from soy and wheat (shoyu)",
+      "url": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+      "retrieved": "2026-12-25",
+      "carbRule": "total, including fibre"
+    }
+  }
+]

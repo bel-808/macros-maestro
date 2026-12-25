@@ -1,0 +1,447 @@
+[
+  {
+    "recipeId": "soy-ginger-braise",
+    "starter": "Soy-ginger chicken with carrot and rice",
+    "amounts": "usual",
+    "lines": [
+      {
+        "ingredientId": "cooking-oil",
+        "grams": 5,
+        "kcal": 44.2,
+        "protein": 0.0,
+        "carbs": 0.0,
+        "fat": 5.0
+      },
+      {
+        "ingredientId": "ginger",
+        "grams": 8,
+        "kcal": 6.4,
+        "protein": 0.1456,
+        "carbs": 1.424,
+        "fat": 0.06
+      },
+      {
+        "ingredientId": "garlic",
+        "grams": 6,
+        "kcal": 8.94,
+        "protein": 0.3816,
+        "carbs": 1.986,
+        "fat": 0.03
+      },
+      {
+        "ingredientId": "light-soy-sauce",
+        "grams": 15,
+        "kcal": 7.95,
+        "protein": 1.221,
+        "carbs": 0.7395,
+        "fat": 0.0855
+      },
+      {
+        "ingredientId": "sugar",
+        "grams": 3,
+        "kcal": 11.61,
+        "protein": 0.0,
+        "carbs": 3.0,
+        "fat": 0.0
+      },
+      {
+        "ingredientId": "chicken-thigh",
+        "grams": 160,
+        "kcal": 193.6,
+        "protein": 31.52,
+        "carbs": 0.0,
+        "fat": 6.592
+      },
+      {
+        "ingredientId": "carrot",
+        "grams": 100,
+        "kcal": 41.0,
+        "protein": 0.93,
+        "carbs": 9.58,
+        "fat": 0.24
+      },
+      {
+        "ingredientId": "chye-sim",
+        "grams": 100,
+        "kcal": 13.0,
+        "protein": 1.5,
+        "carbs": 2.18,
+        "fat": 0.2
+      },
+      {
+        "ingredientId": "jasmine-rice",
+        "grams": 60,
+        "kcal": 219.0,
+        "protein": 4.278,
+        "carbs": 48.0,
+        "fat": 0.396
+      }
+    ],
+    "total": {
+      "kcal": 545.7,
+      "protein": 39.9762,
+      "carbs": 66.9095,
+      "fat": 12.6035
+    },
+    "display": {
+      "kcal": 550,
+      "protein": 40,
+      "carbs": 67,
+      "fat": 13
+    },
+    "allergens": [
+      "gluten",
+      "soy"
+    ]
+  },
+  {
+    "recipeId": "garlic-oyster-stir-fry",
+    "starter": "Prawn and capsicum soba",
+    "amounts": "usual",
+    "lines": [
+      {
+        "ingredientId": "cooking-oil",
+        "grams": 8,
+        "kcal": 70.72,
+        "protein": 0.0,
+        "carbs": 0.0,
+        "fat": 8.0
+      },
+      {
+        "ingredientId": "garlic",
+        "grams": 6,
+        "kcal": 8.94,
+        "protein": 0.3816,
+        "carbs": 1.986,
+        "fat": 0.03
+      },
+      {
+        "ingredientId": "oyster-sauce",
+        "grams": 15,
+        "kcal": 7.65,
+        "protein": 0.2025,
+        "carbs": 1.635,
+        "fat": 0.0375
+      },
+      {
+        "ingredientId": "light-soy-sauce",
+        "grams": 5,
+        "kcal": 2.65,
+        "protein": 0.407,
+        "carbs": 0.2465,
+        "fat": 0.0285
+      },
+      {
+        "ingredientId": "prawns",
+        "grams": 150,
+        "kcal": 127.5,
+        "protein": 30.15,
+        "carbs": 0.0,
+        "fat": 0.765
+      },
+      {
+        "ingredientId": "capsicum",
+        "grams": 100,
+        "kcal": 26.0,
+        "protein": 0.99,
+        "carbs": 6.03,
+        "fat": 0.3
+      },
+      {
+        "ingredientId": "spinach",
+        "grams": 100,
+        "kcal": 23.0,
+        "protein": 2.86,
+        "carbs": 3.63,
+        "fat": 0.39
+      },
+      {
+        "ingredientId": "soba",
+        "grams": 60,
+        "kcal": 201.6,
+        "protein": 8.64,
+        "carbs": 44.76,
+        "fat": 0.426
+      }
+    ],
+    "total": {
+      "kcal": 468.06,
+      "protein": 43.6311,
+      "carbs": 58.2875,
+      "fat": 9.977
+    },
+    "display": {
+      "kcal": 470,
+      "protein": 44,
+      "carbs": 58,
+      "fat": 10
+    },
+    "allergens": [
+      "crustacean",
+      "gluten",
+      "mollusc",
+      "soy",
+      "sulphite"
+    ]
+  },
+  {
+    "recipeId": "tomato-bean-mince",
+    "starter": "Chicken and kidney bean pasta",
+    "amounts": "usual",
+    "lines": [
+      {
+        "ingredientId": "cooking-oil",
+        "grams": 5,
+        "kcal": 44.2,
+        "protein": 0.0,
+        "carbs": 0.0,
+        "fat": 5.0
+      },
+      {
+        "ingredientId": "onion",
+        "grams": 50,
+        "kcal": 20.0,
+        "protein": 0.55,
+        "carbs": 4.67,
+        "fat": 0.05
+      },
+      {
+        "ingredientId": "garlic",
+        "grams": 6,
+        "kcal": 8.94,
+        "protein": 0.3816,
+        "carbs": 1.986,
+        "fat": 0.03
+      },
+      {
+        "ingredientId": "salt",
+        "grams": 1.2,
+        "kcal": 0.0,
+        "protein": 0.0,
+        "carbs": 0.0,
+        "fat": 0.0
+      },
+      {
+        "ingredientId": "sugar",
+        "grams": 2,
+        "kcal": 7.74,
+        "protein": 0.0,
+        "carbs": 2.0,
+        "fat": 0.0
+      },
+      {
+        "ingredientId": "minced-chicken",
+        "grams": 140,
+        "kcal": 200.2,
+        "protein": 24.36,
+        "carbs": 0.056,
+        "fat": 11.34
+      },
+      {
+        "ingredientId": "tomato",
+        "grams": 200,
+        "kcal": 36.0,
+        "protein": 1.76,
+        "carbs": 7.78,
+        "fat": 0.4
+      },
+      {
+        "ingredientId": "kidney-beans",
+        "grams": 80,
+        "kcal": 99.2,
+        "protein": 6.384,
+        "carbs": 17.2,
+        "fat": 0.84
+      },
+      {
+        "ingredientId": "pasta",
+        "grams": 70,
+        "kcal": 259.7,
+        "protein": 9.1,
+        "carbs": 52.29,
+        "fat": 1.057
+      }
+    ],
+    "total": {
+      "kcal": 675.98,
+      "protein": 42.5356,
+      "carbs": 85.982,
+      "fat": 18.717
+    },
+    "display": {
+      "kcal": 680,
+      "protein": 43,
+      "carbs": 86,
+      "fat": 19
+    },
+    "allergens": [
+      "gluten"
+    ]
+  },
+  {
+    "recipeId": "ginger-tomato-soup",
+    "starter": "Silken tofu and spinach soup with rice",
+    "amounts": "usual",
+    "lines": [
+      {
+        "ingredientId": "cooking-oil",
+        "grams": 5,
+        "kcal": 44.2,
+        "protein": 0.0,
+        "carbs": 0.0,
+        "fat": 5.0
+      },
+      {
+        "ingredientId": "ginger",
+        "grams": 10,
+        "kcal": 8.0,
+        "protein": 0.182,
+        "carbs": 1.78,
+        "fat": 0.075
+      },
+      {
+        "ingredientId": "garlic",
+        "grams": 4,
+        "kcal": 5.96,
+        "protein": 0.2544,
+        "carbs": 1.324,
+        "fat": 0.02
+      },
+      {
+        "ingredientId": "salt",
+        "grams": 2,
+        "kcal": 0.0,
+        "protein": 0.0,
+        "carbs": 0.0,
+        "fat": 0.0
+      },
+      {
+        "ingredientId": "silken-tofu",
+        "grams": 300,
+        "kcal": 165.0,
+        "protein": 14.4,
+        "carbs": 8.7,
+        "fat": 8.1
+      },
+      {
+        "ingredientId": "tomato",
+        "grams": 120,
+        "kcal": 21.6,
+        "protein": 1.056,
+        "carbs": 4.668,
+        "fat": 0.24
+      },
+      {
+        "ingredientId": "spinach",
+        "grams": 100,
+        "kcal": 23.0,
+        "protein": 2.86,
+        "carbs": 3.63,
+        "fat": 0.39
+      },
+      {
+        "ingredientId": "jasmine-rice",
+        "grams": 60,
+        "kcal": 219.0,
+        "protein": 4.278,
+        "carbs": 48.0,
+        "fat": 0.396
+      }
+    ],
+    "total": {
+      "kcal": 486.76,
+      "protein": 23.0304,
+      "carbs": 68.102,
+      "fat": 14.221
+    },
+    "display": {
+      "kcal": 490,
+      "protein": 23,
+      "carbs": 68,
+      "fat": 14
+    },
+    "allergens": [
+      "soy"
+    ]
+  },
+  {
+    "recipeId": "garlic-oyster-stir-fry",
+    "starter": "Chicken and broccoli stir-fry",
+    "amounts": "smallest",
+    "lines": [
+      {
+        "ingredientId": "cooking-oil",
+        "grams": 4,
+        "kcal": 35.36,
+        "protein": 0.0,
+        "carbs": 0.0,
+        "fat": 4.0
+      },
+      {
+        "ingredientId": "garlic",
+        "grams": 6,
+        "kcal": 8.94,
+        "protein": 0.3816,
+        "carbs": 1.986,
+        "fat": 0.03
+      },
+      {
+        "ingredientId": "oyster-sauce",
+        "grams": 15,
+        "kcal": 7.65,
+        "protein": 0.2025,
+        "carbs": 1.635,
+        "fat": 0.0375
+      },
+      {
+        "ingredientId": "light-soy-sauce",
+        "grams": 5,
+        "kcal": 2.65,
+        "protein": 0.407,
+        "carbs": 0.2465,
+        "fat": 0.0285
+      },
+      {
+        "ingredientId": "chicken-breast",
+        "grams": 80,
+        "kcal": 96.0,
+        "protein": 18.0,
+        "carbs": 0.0,
+        "fat": 2.096
+      },
+      {
+        "ingredientId": "broccoli",
+        "grams": 60,
+        "kcal": 20.4,
+        "protein": 1.692,
+        "carbs": 3.984,
+        "fat": 0.222
+      },
+      {
+        "ingredientId": "jasmine-rice",
+        "grams": 30,
+        "kcal": 109.5,
+        "protein": 2.139,
+        "carbs": 24.0,
+        "fat": 0.198
+      }
+    ],
+    "total": {
+      "kcal": 280.5,
+      "protein": 22.8221,
+      "carbs": 31.8515,
+      "fat": 6.612
+    },
+    "display": {
+      "kcal": 280,
+      "protein": 23,
+      "carbs": 32,
+      "fat": 7
+    },
+    "allergens": [
+      "gluten",
+      "mollusc",
+      "soy"
+    ]
+  }
+]
