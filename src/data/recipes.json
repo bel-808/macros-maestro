@@ -1,0 +1,2883 @@
+[
+  {
+    "id": "soy-ginger-braise",
+    "name": "Soy-ginger braise with {protein}",
+    "storageType": "cook-ahead",
+    "portionsMin": 1,
+    "portionsMax": 4,
+    "minutes": 50,
+    "equipment": [
+      "hob",
+      "lidded pot",
+      "rice cooker"
+    ],
+    "testStatus": "not_kitchen_tested",
+    "slots": [
+      {
+        "id": "protein",
+        "label": "Protein",
+        "required": true,
+        "options": [
+          {
+            "ingredientId": "chicken-thigh",
+            "grams": 160,
+            "minGrams": 80,
+            "maxGrams": 250,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Cut the chicken thigh into 4 cm pieces. Wash the board, knife and your hands afterwards.",
+              "done": "Check that the thickest piece of chicken is above 75°C, with no pink left."
+            }
+          },
+          {
+            "ingredientId": "firm-tofu",
+            "grams": 200,
+            "minGrams": 100,
+            "maxGrams": 300,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Pat the firm tofu dry and cut it into 3 cm cubes. Brands vary a lot, so check the packet for its calories.",
+              "done": "Check that it is steaming hot all the way through."
+            }
+          },
+          {
+            "ingredientId": "tempeh",
+            "grams": 130,
+            "minGrams": 80,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Cut the tempeh into 1 cm slices.",
+              "done": "Check that it is steaming hot all the way through."
+            }
+          }
+        ]
+      },
+      {
+        "id": "vegetable",
+        "label": "Vegetable",
+        "required": true,
+        "options": [
+          {
+            "ingredientId": "carrot",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Peel the carrot and cut it into 2 cm chunks."
+            }
+          },
+          {
+            "ingredientId": "mushrooms",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Wipe the mushrooms and halve any large ones."
+            }
+          },
+          {
+            "ingredientId": "cabbage",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Cut the cabbage into 4 cm pieces."
+            }
+          }
+        ]
+      },
+      {
+        "id": "greens",
+        "label": "Greens",
+        "required": false,
+        "options": [
+          {
+            "ingredientId": "chye-sim",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Wash the chye sim and cut it into 5 cm lengths."
+            }
+          },
+          {
+            "ingredientId": "kai-lan",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Wash the kai lan. Slice the thick stems thinly and cut the leaves into 5 cm lengths."
+            }
+          },
+          {
+            "ingredientId": "spinach",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Wash the spinach well and drain it."
+            }
+          },
+          {
+            "ingredientId": "broccoli",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Cut the broccoli into small florets."
+            }
+          }
+        ]
+      },
+      {
+        "id": "carb",
+        "label": "Carb",
+        "required": true,
+        "options": [
+          {
+            "ingredientId": "jasmine-rice",
+            "grams": 60,
+            "minGrams": 30,
+            "maxGrams": 110,
+            "stepGrams": 5,
+            "vars": {
+              "prep": "Rinse the jasmine rice and start it in the rice cooker with about 1.2 times its weight in water."
+            }
+          },
+          {
+            "ingredientId": "brown-rice",
+            "grams": 60,
+            "minGrams": 30,
+            "maxGrams": 110,
+            "stepGrams": 5,
+            "vars": {
+              "prep": "Start the brown rice in the rice cooker first, with about 1.7 times its weight in water. It takes about 45 minutes, longer than the rest of the dish."
+            },
+            "minutes": 55
+          }
+        ]
+      }
+    ],
+    "fixed": [
+      {
+        "ingredientId": "cooking-oil",
+        "grams": 5,
+        "minGrams": 3,
+        "maxGrams": 12,
+        "stepGrams": 1,
+        "optional": false
+      },
+      {
+        "ingredientId": "ginger",
+        "grams": 8,
+        "minGrams": 8,
+        "maxGrams": 8,
+        "stepGrams": 1,
+        "optional": false
+      },
+      {
+        "ingredientId": "garlic",
+        "grams": 6,
+        "minGrams": 6,
+        "maxGrams": 6,
+        "stepGrams": 1,
+        "optional": true
+      },
+      {
+        "ingredientId": "light-soy-sauce",
+        "grams": 15,
+        "minGrams": 15,
+        "maxGrams": 15,
+        "stepGrams": 1,
+        "optional": false
+      },
+      {
+        "ingredientId": "sugar",
+        "grams": 3,
+        "minGrams": 3,
+        "maxGrams": 3,
+        "stepGrams": 1,
+        "optional": false
+      }
+    ],
+    "steps": [
+      {
+        "text": "{carb.prep}",
+        "minutes": 0
+      },
+      {
+        "text": "{vegetable.prep} Slice the ginger. Crush the garlic, if using.",
+        "minutes": 0
+      },
+      {
+        "text": "{greens.prep}",
+        "minutes": 0,
+        "when": {
+          "slot": "greens"
+        }
+      },
+      {
+        "text": "{protein.prep}",
+        "minutes": 0
+      },
+      {
+        "text": "Heat the oil in the pot over medium-high heat. Brown the {protein} for about 5 minutes, turning once.",
+        "minutes": 5
+      },
+      {
+        "text": "Add the ginger and garlic and stir for 1 minute, until fragrant.",
+        "minutes": 1
+      },
+      {
+        "text": "Add the {vegetable}, soy sauce, sugar and 150 ml water per portion. Bring to the boil.",
+        "minutes": 0
+      },
+      {
+        "text": "Cover and simmer on low heat for 20 minutes.",
+        "minutes": 20
+      },
+      {
+        "text": "Uncover and simmer for 5 minutes, until the sauce thickens slightly.",
+        "minutes": 5
+      },
+      {
+        "text": "{protein.done}",
+        "minutes": 0
+      },
+      {
+        "text": "Put portions for later into shallow boxes and chill them within 1 hour.",
+        "minutes": 0
+      },
+      {
+        "text": "Boil the {greens} for 1 to 2 minutes just before eating and serve on the side.",
+        "minutes": 2,
+        "when": {
+          "slot": "greens"
+        }
+      },
+      {
+        "text": "Serve with the {carb}.",
+        "minutes": 0
+      }
+    ],
+    "storage": {
+      "fridgeDays": 3,
+      "freezerMonths": 2,
+      "chillWithinMinutes": 60,
+      "reheat": "Reheat once only, to above 75°C all the way through. Bring sauces and soups to the boil.",
+      "notes": "Freeze on cook day and eat within 2 months. Cook the greens fresh each time. Tofu turns firmer and spongier after freezing. Keep rice in its own shallow box. Chill it within 1 hour and eat it within 24 hours, or freeze it on cook day."
+    },
+    "starters": [
+      {
+        "name": "Soy-ginger chicken with carrot and rice",
+        "picks": {
+          "protein": "chicken-thigh",
+          "vegetable": "carrot",
+          "greens": "chye-sim",
+          "carb": "jasmine-rice"
+        },
+        "testStatus": "not_kitchen_tested"
+      },
+      {
+        "name": "Soy-ginger tofu with mushrooms",
+        "picks": {
+          "protein": "firm-tofu",
+          "vegetable": "mushrooms",
+          "greens": "kai-lan",
+          "carb": "brown-rice"
+        },
+        "testStatus": "not_kitchen_tested"
+      },
+      {
+        "name": "Soy-ginger tempeh with cabbage",
+        "picks": {
+          "protein": "tempeh",
+          "vegetable": "cabbage",
+          "carb": "jasmine-rice"
+        },
+        "testStatus": "not_kitchen_tested"
+      }
+    ],
+    "references": [
+      {
+        "title": "Soy Sauce Chicken (Red House Spice)",
+        "url": "https://redhousespice.com/soy-sauce-chicken/"
+      },
+      {
+        "title": "Braised Pork Belly in Soy Sauce, Tau Yew Bak (Rasa Malaysia)",
+        "url": "https://rasamalaysia.com/braised-pork-belly-in-soy-sauce-tau-yew-bak/"
+      },
+      {
+        "title": "Cold food storage chart (FoodSafety.gov)",
+        "url": "https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts"
+      },
+      {
+        "title": "Good food safety practices (Singapore Food Agency)",
+        "url": "https://sfa.gov.sg/food-information/food-safety-education/good-food-safety-practices"
+      }
+    ]
+  },
+  {
+    "id": "garlic-oyster-stir-fry",
+    "name": "Garlic-oyster stir-fry with {protein}",
+    "storageType": "cook-fresh",
+    "portionsMin": 1,
+    "portionsMax": 2,
+    "minutes": 30,
+    "equipment": [
+      "hob",
+      "wok or wide pan",
+      "rice cooker or pot"
+    ],
+    "testStatus": "not_kitchen_tested",
+    "slots": [
+      {
+        "id": "protein",
+        "label": "Protein",
+        "required": true,
+        "options": [
+          {
+            "ingredientId": "chicken-breast",
+            "grams": 150,
+            "minGrams": 80,
+            "maxGrams": 250,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Slice the chicken breast thinly across the grain, about 5 mm thick. Wash the board, knife and your hands afterwards.",
+              "done": "Check that the thickest piece of chicken is above 75°C, with no pink left.",
+              "cook": "4 to 5 minutes"
+            }
+          },
+          {
+            "ingredientId": "chicken-thigh",
+            "grams": 150,
+            "minGrams": 80,
+            "maxGrams": 250,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Cut the chicken thigh into 2 cm strips. Wash the board, knife and your hands afterwards.",
+              "done": "Check that the thickest piece of chicken is above 75°C, with no pink left.",
+              "cook": "5 to 6 minutes"
+            }
+          },
+          {
+            "ingredientId": "lean-pork",
+            "grams": 150,
+            "minGrams": 80,
+            "maxGrams": 230,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Slice the lean pork thinly across the grain, about 5 mm thick. Wash the board, knife and your hands afterwards.",
+              "done": "Check that the thickest piece is above 75°C.",
+              "cook": "3 to 4 minutes"
+            }
+          },
+          {
+            "ingredientId": "lean-beef",
+            "grams": 150,
+            "minGrams": 80,
+            "maxGrams": 230,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Slice the lean beef thinly across the grain, about 5 mm thick. Wash the board, knife and your hands afterwards.",
+              "done": "Check that the thickest piece is above 75°C.",
+              "cook": "2 to 3 minutes"
+            }
+          },
+          {
+            "ingredientId": "prawns",
+            "grams": 150,
+            "minGrams": 80,
+            "maxGrams": 230,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Devein the prawns and pat them dry. Wash the board, knife and your hands afterwards.",
+              "done": "Check that the prawns are above 75°C, pink and firm throughout.",
+              "cook": "2 to 3 minutes"
+            }
+          },
+          {
+            "ingredientId": "firm-tofu",
+            "grams": 180,
+            "minGrams": 100,
+            "maxGrams": 300,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Pat the firm tofu dry and cut it into 2 cm cubes. Brands vary a lot, so check the packet for its calories.",
+              "done": "Check that it is steaming hot all the way through.",
+              "cook": "6 to 8 minutes, turning gently"
+            }
+          }
+        ]
+      },
+      {
+        "id": "vegetable",
+        "label": "Vegetable",
+        "required": true,
+        "options": [
+          {
+            "ingredientId": "broccoli",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Cut the broccoli into small florets."
+            }
+          },
+          {
+            "ingredientId": "cauliflower",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Cut the cauliflower into small florets."
+            }
+          },
+          {
+            "ingredientId": "french-beans",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Trim the French beans, cut them into 4 cm lengths and boil them for 5 minutes. Drain them before frying."
+            }
+          },
+          {
+            "ingredientId": "carrot",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Peel the carrot and slice it 3 mm thick."
+            }
+          },
+          {
+            "ingredientId": "capsicum",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Deseed the capsicum and cut it into strips."
+            }
+          }
+        ]
+      },
+      {
+        "id": "greens",
+        "label": "Greens",
+        "required": false,
+        "options": [
+          {
+            "ingredientId": "chye-sim",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Wash the chye sim and cut it into 5 cm lengths."
+            }
+          },
+          {
+            "ingredientId": "kai-lan",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Wash the kai lan. Slice the thick stems thinly and cut the leaves into 5 cm lengths."
+            }
+          },
+          {
+            "ingredientId": "spinach",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Wash the spinach well and drain it."
+            }
+          },
+          {
+            "ingredientId": "cabbage",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Shred the cabbage."
+            }
+          },
+          {
+            "ingredientId": "mushrooms",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Wipe and slice the mushrooms."
+            }
+          }
+        ]
+      },
+      {
+        "id": "carb",
+        "label": "Carb",
+        "required": true,
+        "options": [
+          {
+            "ingredientId": "jasmine-rice",
+            "grams": 60,
+            "minGrams": 30,
+            "maxGrams": 110,
+            "stepGrams": 5,
+            "vars": {
+              "prep": "Rinse the jasmine rice and start it in the rice cooker with about 1.2 times its weight in water."
+            }
+          },
+          {
+            "ingredientId": "brown-rice",
+            "grams": 60,
+            "minGrams": 30,
+            "maxGrams": 110,
+            "stepGrams": 5,
+            "vars": {
+              "prep": "Start the brown rice in the rice cooker first, with about 1.7 times its weight in water. It takes about 45 minutes, longer than the rest of the dish."
+            },
+            "minutes": 55
+          },
+          {
+            "ingredientId": "rice-vermicelli",
+            "grams": 60,
+            "minGrams": 30,
+            "maxGrams": 100,
+            "stepGrams": 5,
+            "vars": {
+              "prep": "Soak the rice vermicelli in hot water until soft, following the packet time, then drain."
+            }
+          },
+          {
+            "ingredientId": "soba",
+            "grams": 60,
+            "minGrams": 30,
+            "maxGrams": 110,
+            "stepGrams": 5,
+            "vars": {
+              "prep": "Boil the soba following the packet time, then rinse in cold water and drain."
+            }
+          }
+        ]
+      }
+    ],
+    "fixed": [
+      {
+        "ingredientId": "cooking-oil",
+        "grams": 8,
+        "minGrams": 4,
+        "maxGrams": 14,
+        "stepGrams": 1,
+        "optional": false
+      },
+      {
+        "ingredientId": "garlic",
+        "grams": 6,
+        "minGrams": 6,
+        "maxGrams": 6,
+        "stepGrams": 1,
+        "optional": false
+      },
+      {
+        "ingredientId": "oyster-sauce",
+        "grams": 15,
+        "minGrams": 15,
+        "maxGrams": 15,
+        "stepGrams": 1,
+        "optional": false
+      },
+      {
+        "ingredientId": "light-soy-sauce",
+        "grams": 5,
+        "minGrams": 5,
+        "maxGrams": 5,
+        "stepGrams": 1,
+        "optional": false
+      }
+    ],
+    "steps": [
+      {
+        "text": "{carb.prep}",
+        "minutes": 0
+      },
+      {
+        "text": "{vegetable.prep}",
+        "minutes": 0
+      },
+      {
+        "text": "{greens.prep}",
+        "minutes": 0,
+        "when": {
+          "slot": "greens"
+        }
+      },
+      {
+        "text": "Chop the garlic. Mix the oyster sauce, soy sauce and 1 tablespoon of water per portion.",
+        "minutes": 0
+      },
+      {
+        "text": "{protein.prep}",
+        "minutes": 0
+      },
+      {
+        "text": "Heat half the oil in the pan over high heat. Fry the {protein} in one layer for {protein.cook}, then take it out. Cook more than 2 portions in batches.",
+        "minutes": 0
+      },
+      {
+        "text": "Add the rest of the oil and the garlic and stir for 20 seconds.",
+        "minutes": 0
+      },
+      {
+        "text": "Add the {vegetable} and 2 tablespoons of water per portion. Cover and cook for 3 to 4 minutes, until tender.",
+        "minutes": 4
+      },
+      {
+        "text": "Add the {greens} and stir for 1 to 2 minutes, until just cooked.",
+        "minutes": 2,
+        "when": {
+          "slot": "greens"
+        }
+      },
+      {
+        "text": "Return the {protein}, pour in the sauce and toss for 1 minute.",
+        "minutes": 1
+      },
+      {
+        "text": "{protein.done}",
+        "minutes": 0
+      },
+      {
+        "text": "Serve at once with the {carb}.",
+        "minutes": 0
+      }
+    ],
+    "storage": {
+      "fridgeDays": 1,
+      "freezerMonths": null,
+      "chillWithinMinutes": 60,
+      "reheat": "Reheat once only, to above 75°C all the way through.",
+      "notes": "Best cooked fresh. You can cut the vegetables and mix the sauce a day ahead. Cook or freeze raw chicken and prawns within 2 days of buying them. Chill leftovers within 1 hour. Keep rice in its own shallow box. Chill it within 1 hour and eat it within 24 hours, or freeze it on cook day."
+    },
+    "starters": [
+      {
+        "name": "Chicken and broccoli stir-fry",
+        "picks": {
+          "protein": "chicken-breast",
+          "vegetable": "broccoli",
+          "carb": "jasmine-rice"
+        },
+        "testStatus": "not_kitchen_tested"
+      },
+      {
+        "name": "Prawn and capsicum soba",
+        "picks": {
+          "protein": "prawns",
+          "vegetable": "capsicum",
+          "greens": "spinach",
+          "carb": "soba"
+        },
+        "testStatus": "not_kitchen_tested"
+      },
+      {
+        "name": "Beef and French bean bee hoon",
+        "picks": {
+          "protein": "lean-beef",
+          "vegetable": "french-beans",
+          "carb": "rice-vermicelli"
+        },
+        "testStatus": "not_kitchen_tested"
+      }
+    ],
+    "references": [
+      {
+        "title": "Chicken and Broccoli (Omnivore's Cookbook)",
+        "url": "https://omnivorescookbook.com/chicken-and-broccoli/"
+      },
+      {
+        "title": "Chicken and Broccoli with Brown Sauce (The Woks of Life)",
+        "url": "https://thewoksoflife.com/chinese-chicken-broccoli-brown-sauce/"
+      },
+      {
+        "title": "Cold food storage chart (FoodSafety.gov)",
+        "url": "https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts"
+      },
+      {
+        "title": "Good food safety practices (Singapore Food Agency)",
+        "url": "https://sfa.gov.sg/food-information/food-safety-education/good-food-safety-practices"
+      }
+    ]
+  },
+  {
+    "id": "tomato-bean-mince",
+    "name": "Tomato and bean mince with {protein}",
+    "storageType": "cook-ahead",
+    "portionsMin": 1,
+    "portionsMax": 4,
+    "minutes": 45,
+    "equipment": [
+      "hob",
+      "wide pan with lid",
+      "rice cooker or pot"
+    ],
+    "testStatus": "not_kitchen_tested",
+    "slots": [
+      {
+        "id": "protein",
+        "label": "Protein",
+        "required": true,
+        "options": [
+          {
+            "ingredientId": "minced-chicken",
+            "grams": 140,
+            "minGrams": 80,
+            "maxGrams": 230,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Keep the minced chicken in the fridge until the pan is hot. Wash your hands after handling it.",
+              "done": "Check that the mince is above 75°C, with no pink left."
+            }
+          },
+          {
+            "ingredientId": "lean-minced-pork",
+            "grams": 140,
+            "minGrams": 80,
+            "maxGrams": 230,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Keep the minced pork in the fridge until the pan is hot. Wash your hands after handling it.",
+              "done": "Check that the mince is above 75°C, with no pink left."
+            }
+          },
+          {
+            "ingredientId": "lean-minced-beef",
+            "grams": 140,
+            "minGrams": 80,
+            "maxGrams": 230,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Keep the minced beef in the fridge until the pan is hot. Wash your hands after handling it.",
+              "done": "Check that the mince is above 75°C, with no pink left."
+            }
+          },
+          {
+            "ingredientId": "firm-tofu",
+            "grams": 180,
+            "minGrams": 100,
+            "maxGrams": 300,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Pat the firm tofu dry and crumble it into small pieces. Brands vary a lot, so check the packet for its calories.",
+              "done": "Check that it is steaming hot all the way through."
+            }
+          },
+          {
+            "ingredientId": "tempeh",
+            "grams": 130,
+            "minGrams": 80,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Crumble the tempeh into small pieces.",
+              "done": "Check that it is steaming hot all the way through."
+            }
+          }
+        ]
+      },
+      {
+        "id": "tomato",
+        "label": "Tomato",
+        "required": true,
+        "options": [
+          {
+            "ingredientId": "tomato",
+            "grams": 200,
+            "minGrams": 120,
+            "maxGrams": 300,
+            "stepGrams": 10,
+            "vars": {}
+          }
+        ]
+      },
+      {
+        "id": "beans",
+        "label": "Beans",
+        "required": false,
+        "options": [
+          {
+            "ingredientId": "kidney-beans",
+            "grams": 80,
+            "minGrams": 40,
+            "maxGrams": 150,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Drain and rinse the canned kidney beans."
+            }
+          },
+          {
+            "ingredientId": "chickpeas",
+            "grams": 80,
+            "minGrams": 40,
+            "maxGrams": 150,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Drain and rinse the canned chickpeas."
+            }
+          }
+        ]
+      },
+      {
+        "id": "vegetable",
+        "label": "Vegetable",
+        "required": false,
+        "options": [
+          {
+            "ingredientId": "carrot",
+            "grams": 80,
+            "minGrams": 60,
+            "maxGrams": 150,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Peel the carrot and dice it small."
+            }
+          },
+          {
+            "ingredientId": "capsicum",
+            "grams": 80,
+            "minGrams": 60,
+            "maxGrams": 150,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Deseed and dice the capsicum."
+            }
+          },
+          {
+            "ingredientId": "mushrooms",
+            "grams": 80,
+            "minGrams": 60,
+            "maxGrams": 150,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Wipe and chop the mushrooms."
+            }
+          },
+          {
+            "ingredientId": "spinach",
+            "grams": 80,
+            "minGrams": 60,
+            "maxGrams": 150,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Wash the spinach well and chop it."
+            }
+          }
+        ]
+      },
+      {
+        "id": "carb",
+        "label": "Carb",
+        "required": true,
+        "options": [
+          {
+            "ingredientId": "pasta",
+            "grams": 70,
+            "minGrams": 35,
+            "maxGrams": 120,
+            "stepGrams": 5,
+            "vars": {
+              "prep": "Put the pasta on to boil about 15 minutes before the end, following the packet time, then drain."
+            }
+          },
+          {
+            "ingredientId": "jasmine-rice",
+            "grams": 60,
+            "minGrams": 30,
+            "maxGrams": 110,
+            "stepGrams": 5,
+            "vars": {
+              "prep": "Rinse the jasmine rice and start it in the rice cooker with about 1.2 times its weight in water."
+            }
+          },
+          {
+            "ingredientId": "brown-rice",
+            "grams": 60,
+            "minGrams": 30,
+            "maxGrams": 110,
+            "stepGrams": 5,
+            "vars": {
+              "prep": "Start the brown rice in the rice cooker first, with about 1.7 times its weight in water. It takes about 45 minutes, longer than the rest of the dish."
+            },
+            "minutes": 55
+          },
+          {
+            "ingredientId": "sweet-potato",
+            "grams": 200,
+            "minGrams": 100,
+            "maxGrams": 350,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Scrub the sweet potato, cut it into 3 cm chunks. About 20 minutes before the end, steam or boil it for 12 to 15 minutes, until soft."
+            }
+          }
+        ]
+      }
+    ],
+    "fixed": [
+      {
+        "ingredientId": "cooking-oil",
+        "grams": 5,
+        "minGrams": 3,
+        "maxGrams": 12,
+        "stepGrams": 1,
+        "optional": false
+      },
+      {
+        "ingredientId": "onion",
+        "grams": 50,
+        "minGrams": 50,
+        "maxGrams": 50,
+        "stepGrams": 1,
+        "optional": false
+      },
+      {
+        "ingredientId": "garlic",
+        "grams": 6,
+        "minGrams": 6,
+        "maxGrams": 6,
+        "stepGrams": 1,
+        "optional": true
+      },
+      {
+        "ingredientId": "salt",
+        "grams": 1.2,
+        "minGrams": 1.2,
+        "maxGrams": 1.2,
+        "stepGrams": 1,
+        "optional": false
+      },
+      {
+        "ingredientId": "sugar",
+        "grams": 2,
+        "minGrams": 2,
+        "maxGrams": 2,
+        "stepGrams": 1,
+        "optional": false
+      }
+    ],
+    "steps": [
+      {
+        "text": "{carb.prep}",
+        "minutes": 0
+      },
+      {
+        "text": "Chop the onion and tomato. Chop the garlic, if using.",
+        "minutes": 0
+      },
+      {
+        "text": "{beans.prep}",
+        "minutes": 0,
+        "when": {
+          "slot": "beans"
+        }
+      },
+      {
+        "text": "{vegetable.prep}",
+        "minutes": 0,
+        "when": {
+          "slot": "vegetable"
+        }
+      },
+      {
+        "text": "{protein.prep}",
+        "minutes": 0
+      },
+      {
+        "text": "Heat the oil over medium-high heat. Fry the {protein} for 6 to 8 minutes, until browned, breaking up every lump.",
+        "minutes": 8
+      },
+      {
+        "text": "Add the onion and garlic and cook for 3 minutes, until soft.",
+        "minutes": 3
+      },
+      {
+        "text": "Add the tomato, salt, sugar and 50 ml water per portion.",
+        "minutes": 0
+      },
+      {
+        "text": "Add the {beans}.",
+        "minutes": 0,
+        "when": {
+          "slot": "beans"
+        }
+      },
+      {
+        "text": "Add the {vegetable}.",
+        "minutes": 0,
+        "when": {
+          "slot": "vegetable"
+        }
+      },
+      {
+        "text": "Bring to the boil, then cover and simmer on low heat for 20 minutes.",
+        "minutes": 20
+      },
+      {
+        "text": "Uncover and simmer for 5 minutes, until thick. Add black pepper to taste.",
+        "minutes": 5
+      },
+      {
+        "text": "{protein.done}",
+        "minutes": 0
+      },
+      {
+        "text": "Put portions for later into shallow boxes and chill them within 1 hour.",
+        "minutes": 0
+      },
+      {
+        "text": "Serve with the {carb}.",
+        "minutes": 0
+      }
+    ],
+    "storage": {
+      "fridgeDays": 3,
+      "freezerMonths": 2,
+      "chillWithinMinutes": 60,
+      "reheat": "Reheat once only, to above 75°C all the way through. Bring sauces and soups to the boil.",
+      "notes": "Freeze the mince on cook day, without the pasta or sweet potato, and eat within 2 months. Keep rice in its own shallow box. Chill it within 1 hour and eat it within 24 hours, or freeze it on cook day."
+    },
+    "starters": [
+      {
+        "name": "Chicken and kidney bean pasta",
+        "picks": {
+          "protein": "minced-chicken",
+          "beans": "kidney-beans",
+          "carb": "pasta",
+          "tomato": "tomato"
+        },
+        "testStatus": "not_kitchen_tested"
+      },
+      {
+        "name": "Beef and mushroom mince with rice",
+        "picks": {
+          "protein": "lean-minced-beef",
+          "vegetable": "mushrooms",
+          "carb": "jasmine-rice",
+          "tomato": "tomato"
+        },
+        "testStatus": "not_kitchen_tested"
+      },
+      {
+        "name": "Tempeh and chickpea sweet potato bowl",
+        "picks": {
+          "protein": "tempeh",
+          "beans": "chickpeas",
+          "vegetable": "spinach",
+          "carb": "sweet-potato",
+          "tomato": "tomato"
+        },
+        "testStatus": "not_kitchen_tested"
+      }
+    ],
+    "references": [
+      {
+        "title": "Turkey Chilli (Hungry Healthy Happy)",
+        "url": "https://hungryhealthyhappy.com/turkey-chilli/"
+      },
+      {
+        "title": "Chilli con carne (NHS Healthier Families)",
+        "url": "https://www.nhs.uk/healthier-families/recipes/chilli-con-carne/"
+      },
+      {
+        "title": "Turkey chilli con carne (World Cancer Research Fund)",
+        "url": "https://www.wcrf.org/recipes/turkey-chilli-con-carne/"
+      },
+      {
+        "title": "Cold food storage chart (FoodSafety.gov)",
+        "url": "https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts"
+      },
+      {
+        "title": "Good food safety practices (Singapore Food Agency)",
+        "url": "https://sfa.gov.sg/food-information/food-safety-education/good-food-safety-practices"
+      }
+    ]
+  },
+  {
+    "id": "ginger-tomato-soup",
+    "name": "Ginger-tomato soup with {protein}",
+    "storageType": "cook-fresh",
+    "portionsMin": 1,
+    "portionsMax": 2,
+    "minutes": 30,
+    "equipment": [
+      "hob",
+      "pot",
+      "rice cooker or second pot"
+    ],
+    "testStatus": "not_kitchen_tested",
+    "slots": [
+      {
+        "id": "protein",
+        "label": "Protein",
+        "required": true,
+        "options": [
+          {
+            "ingredientId": "white-fish-fillet",
+            "grams": 150,
+            "minGrams": 80,
+            "maxGrams": 250,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Check the fish fillet for bones and slice it 1 cm thick. Wash the board, knife and your hands afterwards.",
+              "done": "Check that the fish is above 75°C, opaque and flakes easily.",
+              "cook": "3 to 4 minutes"
+            }
+          },
+          {
+            "ingredientId": "mackerel",
+            "grams": 150,
+            "minGrams": 80,
+            "maxGrams": 250,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Check the mackerel for bones and slice it 1 cm thick. Wash the board, knife and your hands afterwards.",
+              "done": "Check that the fish is above 75°C, opaque and flakes easily.",
+              "cook": "3 to 4 minutes"
+            }
+          },
+          {
+            "ingredientId": "salmon-fillet",
+            "grams": 150,
+            "minGrams": 80,
+            "maxGrams": 250,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Check the salmon for bones and slice it 1 cm thick. Wash the board, knife and your hands afterwards.",
+              "done": "Check that the fish is above 75°C, opaque and flakes easily.",
+              "cook": "3 to 4 minutes"
+            }
+          },
+          {
+            "ingredientId": "prawns",
+            "grams": 150,
+            "minGrams": 80,
+            "maxGrams": 230,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Devein the prawns. Wash the board, knife and your hands afterwards.",
+              "done": "Check that the prawns are above 75°C, pink and firm throughout.",
+              "cook": "2 to 3 minutes"
+            }
+          },
+          {
+            "ingredientId": "chicken-breast",
+            "grams": 150,
+            "minGrams": 80,
+            "maxGrams": 250,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Slice the chicken breast 5 mm thick. Wash the board, knife and your hands afterwards.",
+              "done": "Check that the thickest piece of chicken is above 75°C, with no pink left.",
+              "cook": "5 to 6 minutes"
+            }
+          },
+          {
+            "ingredientId": "silken-tofu",
+            "grams": 300,
+            "minGrams": 150,
+            "maxGrams": 400,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Cut the silken tofu into 3 cm cubes.",
+              "done": "Check that it is steaming hot all the way through.",
+              "cook": "3 minutes, stirring gently"
+            }
+          }
+        ]
+      },
+      {
+        "id": "tomato",
+        "label": "Tomato",
+        "required": true,
+        "options": [
+          {
+            "ingredientId": "tomato",
+            "grams": 120,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {}
+          }
+        ]
+      },
+      {
+        "id": "greens",
+        "label": "Greens",
+        "required": false,
+        "options": [
+          {
+            "ingredientId": "chye-sim",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Wash the chye sim and cut it into 5 cm lengths."
+            }
+          },
+          {
+            "ingredientId": "kai-lan",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Wash the kai lan. Slice the thick stems thinly and cut the leaves into 5 cm lengths."
+            }
+          },
+          {
+            "ingredientId": "spinach",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Wash the spinach well and drain it."
+            }
+          },
+          {
+            "ingredientId": "cabbage",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Shred the cabbage."
+            }
+          }
+        ]
+      },
+      {
+        "id": "mushrooms",
+        "label": "Mushrooms",
+        "required": false,
+        "options": [
+          {
+            "ingredientId": "mushrooms",
+            "grams": 60,
+            "minGrams": 40,
+            "maxGrams": 150,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Wipe and slice the mushrooms."
+            }
+          }
+        ]
+      },
+      {
+        "id": "carb",
+        "label": "Carb",
+        "required": true,
+        "options": [
+          {
+            "ingredientId": "rice-vermicelli",
+            "grams": 60,
+            "minGrams": 30,
+            "maxGrams": 100,
+            "stepGrams": 5,
+            "vars": {
+              "prep": "Soak the rice vermicelli in hot water until soft, following the packet time, then drain."
+            }
+          },
+          {
+            "ingredientId": "soba",
+            "grams": 60,
+            "minGrams": 30,
+            "maxGrams": 110,
+            "stepGrams": 5,
+            "vars": {
+              "prep": "Boil the soba following the packet time, then rinse in cold water and drain."
+            }
+          },
+          {
+            "ingredientId": "jasmine-rice",
+            "grams": 60,
+            "minGrams": 30,
+            "maxGrams": 110,
+            "stepGrams": 5,
+            "vars": {
+              "prep": "Rinse the jasmine rice and start it in the rice cooker with about 1.2 times its weight in water."
+            }
+          },
+          {
+            "ingredientId": "brown-rice",
+            "grams": 60,
+            "minGrams": 30,
+            "maxGrams": 110,
+            "stepGrams": 5,
+            "vars": {
+              "prep": "Start the brown rice in the rice cooker first, with about 1.7 times its weight in water. It takes about 45 minutes, longer than the rest of the dish."
+            },
+            "minutes": 55
+          }
+        ]
+      },
+      {
+        "id": "garnish",
+        "label": "Garnish",
+        "required": false,
+        "options": [
+          {
+            "ingredientId": "spring-onion",
+            "grams": 10,
+            "minGrams": 5,
+            "maxGrams": 20,
+            "stepGrams": 5,
+            "vars": {}
+          }
+        ]
+      }
+    ],
+    "fixed": [
+      {
+        "ingredientId": "cooking-oil",
+        "grams": 5,
+        "minGrams": 3,
+        "maxGrams": 10,
+        "stepGrams": 1,
+        "optional": false
+      },
+      {
+        "ingredientId": "ginger",
+        "grams": 10,
+        "minGrams": 10,
+        "maxGrams": 10,
+        "stepGrams": 1,
+        "optional": false
+      },
+      {
+        "ingredientId": "garlic",
+        "grams": 4,
+        "minGrams": 4,
+        "maxGrams": 4,
+        "stepGrams": 1,
+        "optional": true
+      },
+      {
+        "ingredientId": "salt",
+        "grams": 2,
+        "minGrams": 2,
+        "maxGrams": 2,
+        "stepGrams": 1,
+        "optional": false
+      }
+    ],
+    "steps": [
+      {
+        "text": "{carb.prep}",
+        "minutes": 0
+      },
+      {
+        "text": "Slice the ginger thinly and cut the tomato into wedges. Crush the garlic, if using.",
+        "minutes": 0
+      },
+      {
+        "text": "{mushrooms.prep}",
+        "minutes": 0,
+        "when": {
+          "slot": "mushrooms"
+        }
+      },
+      {
+        "text": "{greens.prep}",
+        "minutes": 0,
+        "when": {
+          "slot": "greens"
+        }
+      },
+      {
+        "text": "{protein.prep}",
+        "minutes": 0
+      },
+      {
+        "text": "Heat the oil in the pot over medium heat. Fry the ginger and garlic for 1 minute, until fragrant.",
+        "minutes": 1
+      },
+      {
+        "text": "Add the tomato and stir for 2 minutes. Add 400 ml water per portion and half the salt.",
+        "minutes": 2
+      },
+      {
+        "text": "Add the {mushrooms}.",
+        "minutes": 0,
+        "when": {
+          "slot": "mushrooms"
+        }
+      },
+      {
+        "text": "Simmer for 8 minutes.",
+        "minutes": 8
+      },
+      {
+        "text": "Add the {protein} and keep the soup at a gentle simmer for {protein.cook}.",
+        "minutes": 0
+      },
+      {
+        "text": "{protein.done}",
+        "minutes": 0
+      },
+      {
+        "text": "Add the {greens} and cook for 1 minute.",
+        "minutes": 1,
+        "when": {
+          "slot": "greens"
+        }
+      },
+      {
+        "text": "Taste the soup, then add the rest of the salt only if you need it.",
+        "minutes": 0
+      },
+      {
+        "text": "Put the {carb} in a bowl and ladle the soup over it. Finish with pepper.",
+        "minutes": 0
+      },
+      {
+        "text": "Slice the {garnish} and scatter it over.",
+        "minutes": 0,
+        "when": {
+          "slot": "garnish"
+        }
+      }
+    ],
+    "storage": {
+      "fridgeDays": 1,
+      "freezerMonths": null,
+      "chillWithinMinutes": 60,
+      "reheat": "Reheat once only, to above 75°C all the way through. Bring sauces and soups to the boil.",
+      "notes": "Best cooked fresh. The soup base without protein or greens keeps 3 days in the fridge, so make it ahead and cook the protein on the day. Store noodles separately from the soup. Chill leftovers within 1 hour. Keep rice in its own shallow box. Chill it within 1 hour and eat it within 24 hours, or freeze it on cook day."
+    },
+    "starters": [
+      {
+        "name": "Sliced fish bee hoon soup",
+        "picks": {
+          "protein": "white-fish-fillet",
+          "greens": "chye-sim",
+          "carb": "rice-vermicelli",
+          "tomato": "tomato"
+        },
+        "testStatus": "not_kitchen_tested"
+      },
+      {
+        "name": "Salmon and mushroom soba soup",
+        "picks": {
+          "protein": "salmon-fillet",
+          "mushrooms": "mushrooms",
+          "carb": "soba",
+          "tomato": "tomato"
+        },
+        "testStatus": "not_kitchen_tested"
+      },
+      {
+        "name": "Silken tofu and spinach soup with rice",
+        "picks": {
+          "protein": "silken-tofu",
+          "greens": "spinach",
+          "carb": "jasmine-rice",
+          "tomato": "tomato"
+        },
+        "testStatus": "not_kitchen_tested"
+      }
+    ],
+    "references": [
+      {
+        "title": "Easy Fish Tofu Soup (The Woks of Life)",
+        "url": "https://thewoksoflife.com/2014/12/easy-fish-tofu-soup/"
+      },
+      {
+        "title": "Tomato Egg Drop Soup (The Woks of Life)",
+        "url": "https://thewoksoflife.com/tomato-egg-drop-soup/"
+      },
+      {
+        "title": "Sliced Fish Bee Hoon Soup (Singapore Heart Foundation)",
+        "url": "https://www.myheart.org.sg/?p=20045"
+      },
+      {
+        "title": "Cold food storage chart (FoodSafety.gov)",
+        "url": "https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts"
+      },
+      {
+        "title": "Good food safety practices (Singapore Food Agency)",
+        "url": "https://sfa.gov.sg/food-information/food-safety-education/good-food-safety-practices"
+      }
+    ]
+  },
+  {
+    "id": "tomato-egg-stir-fry",
+    "name": "Tomato and egg stir-fry",
+    "storageType": "cook-fresh",
+    "portionsMin": 1,
+    "portionsMax": 2,
+    "minutes": 25,
+    "equipment": [
+      "hob",
+      "pan",
+      "rice cooker or pot"
+    ],
+    "testStatus": "not_kitchen_tested",
+    "slots": [
+      {
+        "id": "protein",
+        "label": "Eggs",
+        "required": true,
+        "options": [
+          {
+            "ingredientId": "eggs",
+            "grams": 150,
+            "minGrams": 100,
+            "maxGrams": 250,
+            "stepGrams": 50,
+            "vars": {
+              "prep": "Crack the eggs into a bowl. Wash your hands afterwards.",
+              "done": "Check that no liquid egg is left."
+            }
+          }
+        ]
+      },
+      {
+        "id": "extra-egg",
+        "label": "Extra egg white",
+        "required": false,
+        "options": [
+          {
+            "ingredientId": "liquid-egg-whites",
+            "grams": 100,
+            "minGrams": 50,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {}
+          }
+        ]
+      },
+      {
+        "id": "tomato",
+        "label": "Tomato",
+        "required": true,
+        "options": [
+          {
+            "ingredientId": "tomato",
+            "grams": 250,
+            "minGrams": 150,
+            "maxGrams": 350,
+            "stepGrams": 10,
+            "vars": {}
+          }
+        ]
+      },
+      {
+        "id": "greens",
+        "label": "Greens",
+        "required": false,
+        "options": [
+          {
+            "ingredientId": "chye-sim",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Wash the chye sim and cut it into 5 cm lengths."
+            }
+          },
+          {
+            "ingredientId": "kai-lan",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Wash the kai lan. Slice the thick stems thinly and cut the leaves into 5 cm lengths."
+            }
+          },
+          {
+            "ingredientId": "spinach",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Wash the spinach well and drain it."
+            }
+          },
+          {
+            "ingredientId": "cabbage",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Shred the cabbage."
+            }
+          }
+        ]
+      },
+      {
+        "id": "carb",
+        "label": "Carb",
+        "required": true,
+        "options": [
+          {
+            "ingredientId": "jasmine-rice",
+            "grams": 60,
+            "minGrams": 30,
+            "maxGrams": 110,
+            "stepGrams": 5,
+            "vars": {
+              "prep": "Rinse the jasmine rice and start it in the rice cooker with about 1.2 times its weight in water."
+            }
+          },
+          {
+            "ingredientId": "brown-rice",
+            "grams": 60,
+            "minGrams": 30,
+            "maxGrams": 110,
+            "stepGrams": 5,
+            "vars": {
+              "prep": "Start the brown rice in the rice cooker first, with about 1.7 times its weight in water. It takes about 45 minutes, longer than the rest of the dish."
+            },
+            "minutes": 55
+          },
+          {
+            "ingredientId": "rice-vermicelli",
+            "grams": 60,
+            "minGrams": 30,
+            "maxGrams": 100,
+            "stepGrams": 5,
+            "vars": {
+              "prep": "Soak the rice vermicelli in hot water until soft, following the packet time, then drain."
+            }
+          },
+          {
+            "ingredientId": "soba",
+            "grams": 60,
+            "minGrams": 30,
+            "maxGrams": 110,
+            "stepGrams": 5,
+            "vars": {
+              "prep": "Boil the soba following the packet time, then rinse in cold water and drain."
+            }
+          }
+        ]
+      },
+      {
+        "id": "garnish",
+        "label": "Garnish",
+        "required": false,
+        "options": [
+          {
+            "ingredientId": "spring-onion",
+            "grams": 10,
+            "minGrams": 5,
+            "maxGrams": 20,
+            "stepGrams": 5,
+            "vars": {}
+          }
+        ]
+      }
+    ],
+    "fixed": [
+      {
+        "ingredientId": "cooking-oil",
+        "grams": 8,
+        "minGrams": 5,
+        "maxGrams": 15,
+        "stepGrams": 1,
+        "optional": false
+      },
+      {
+        "ingredientId": "sugar",
+        "grams": 4,
+        "minGrams": 4,
+        "maxGrams": 4,
+        "stepGrams": 1,
+        "optional": false
+      },
+      {
+        "ingredientId": "salt",
+        "grams": 1.2,
+        "minGrams": 1.2,
+        "maxGrams": 1.2,
+        "stepGrams": 1,
+        "optional": false
+      }
+    ],
+    "steps": [
+      {
+        "text": "{carb.prep}",
+        "minutes": 0
+      },
+      {
+        "text": "Cut the tomato into wedges.",
+        "minutes": 0
+      },
+      {
+        "text": "{greens.prep}",
+        "minutes": 0,
+        "when": {
+          "slot": "greens"
+        }
+      },
+      {
+        "text": "Slice the {garnish}.",
+        "minutes": 0,
+        "when": {
+          "slot": "garnish"
+        }
+      },
+      {
+        "text": "{protein.prep}",
+        "minutes": 0
+      },
+      {
+        "text": "Add the {extra-egg} to the bowl.",
+        "minutes": 0,
+        "when": {
+          "slot": "extra-egg"
+        }
+      },
+      {
+        "text": "Beat the eggs with half the salt.",
+        "minutes": 0
+      },
+      {
+        "text": "Heat half the oil in the pan over medium-high heat. Pour in the egg, stir gently until just set, then take it out.",
+        "minutes": 2
+      },
+      {
+        "text": "Heat the rest of the oil. Fry the tomato for 2 minutes, then add the sugar, the rest of the salt and 50 ml water per portion.",
+        "minutes": 2
+      },
+      {
+        "text": "Cover and cook for 3 minutes, until the tomato is soft and saucy.",
+        "minutes": 3
+      },
+      {
+        "text": "Add the {greens} and cook for 2 minutes.",
+        "minutes": 2,
+        "when": {
+          "slot": "greens"
+        }
+      },
+      {
+        "text": "Return the egg and stir for 1 to 2 minutes, until fully set.",
+        "minutes": 2
+      },
+      {
+        "text": "{protein.done}",
+        "minutes": 0
+      },
+      {
+        "text": "Scatter over the {garnish}.",
+        "minutes": 0,
+        "when": {
+          "slot": "garnish"
+        }
+      },
+      {
+        "text": "Serve at once with the {carb}.",
+        "minutes": 0
+      }
+    ],
+    "storage": {
+      "fridgeDays": 1,
+      "freezerMonths": null,
+      "chillWithinMinutes": 60,
+      "reheat": "Reheat once only, to above 75°C all the way through.",
+      "notes": "Best cooked fresh. Chill leftovers within 1 hour. Keep rice in its own shallow box. Chill it within 1 hour and eat it within 24 hours, or freeze it on cook day."
+    },
+    "starters": [
+      {
+        "name": "Tomato and egg with rice",
+        "picks": {
+          "protein": "eggs",
+          "tomato": "tomato",
+          "carb": "jasmine-rice"
+        },
+        "testStatus": "not_kitchen_tested"
+      },
+      {
+        "name": "High-protein tomato egg with greens",
+        "picks": {
+          "protein": "eggs",
+          "extra-egg": "liquid-egg-whites",
+          "tomato": "tomato",
+          "greens": "chye-sim",
+          "carb": "jasmine-rice"
+        },
+        "testStatus": "not_kitchen_tested"
+      },
+      {
+        "name": "Tomato and egg bee hoon",
+        "picks": {
+          "protein": "eggs",
+          "tomato": "tomato",
+          "carb": "rice-vermicelli"
+        },
+        "testStatus": "not_kitchen_tested"
+      }
+    ],
+    "references": [
+      {
+        "title": "Stir-fried Tomato and Egg (The Woks of Life)",
+        "url": "https://thewoksoflife.com/stir-fried-tomato-and-egg/"
+      },
+      {
+        "title": "Cold food storage chart (FoodSafety.gov)",
+        "url": "https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts"
+      },
+      {
+        "title": "Good food safety practices (Singapore Food Agency)",
+        "url": "https://sfa.gov.sg/food-information/food-safety-education/good-food-safety-practices"
+      }
+    ]
+  },
+  {
+    "id": "spinach-tomato-curry",
+    "name": "Spinach and tomato curry with {protein}",
+    "storageType": "cook-ahead",
+    "portionsMin": 1,
+    "portionsMax": 4,
+    "minutes": 40,
+    "equipment": [
+      "hob",
+      "pot with lid",
+      "rice cooker or pot"
+    ],
+    "testStatus": "not_kitchen_tested",
+    "slots": [
+      {
+        "id": "protein",
+        "label": "Protein",
+        "required": true,
+        "options": [
+          {
+            "ingredientId": "chickpeas",
+            "grams": 180,
+            "minGrams": 100,
+            "maxGrams": 300,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Drain and rinse the canned chickpeas.",
+              "done": "Check that the curry is bubbling all the way through."
+            }
+          },
+          {
+            "ingredientId": "lentils",
+            "grams": 70,
+            "minGrams": 40,
+            "maxGrams": 120,
+            "stepGrams": 5,
+            "vars": {
+              "prep": "Rinse the lentils, boil them in plenty of water until soft (about 25 minutes for green or brown lentils), then drain.",
+              "done": "Check that the lentils are completely soft."
+            }
+          },
+          {
+            "ingredientId": "firm-tofu",
+            "grams": 200,
+            "minGrams": 100,
+            "maxGrams": 300,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Pat the firm tofu dry and cut it into 2 cm cubes. Brands vary a lot, so check the packet for its calories.",
+              "done": "Check that the tofu is steaming hot all the way through."
+            }
+          },
+          {
+            "ingredientId": "chicken-breast",
+            "grams": 150,
+            "minGrams": 80,
+            "maxGrams": 250,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Cut the chicken breast into 2 cm pieces. Wash the board, knife and your hands afterwards.",
+              "done": "Check that the thickest piece of chicken is above 75°C, with no pink left."
+            }
+          },
+          {
+            "ingredientId": "chicken-thigh",
+            "grams": 150,
+            "minGrams": 80,
+            "maxGrams": 250,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Cut the chicken thigh into 3 cm pieces. Wash the board, knife and your hands afterwards.",
+              "done": "Check that the thickest piece of chicken is above 75°C, with no pink left."
+            }
+          }
+        ]
+      },
+      {
+        "id": "tomato",
+        "label": "Tomato",
+        "required": true,
+        "options": [
+          {
+            "ingredientId": "tomato",
+            "grams": 180,
+            "minGrams": 120,
+            "maxGrams": 300,
+            "stepGrams": 10,
+            "vars": {}
+          }
+        ]
+      },
+      {
+        "id": "spinach",
+        "label": "Spinach",
+        "required": true,
+        "options": [
+          {
+            "ingredientId": "spinach",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {}
+          }
+        ]
+      },
+      {
+        "id": "carb",
+        "label": "Carb",
+        "required": true,
+        "options": [
+          {
+            "ingredientId": "jasmine-rice",
+            "grams": 60,
+            "minGrams": 30,
+            "maxGrams": 110,
+            "stepGrams": 5,
+            "vars": {
+              "prep": "Rinse the jasmine rice and start it in the rice cooker with about 1.2 times its weight in water."
+            }
+          },
+          {
+            "ingredientId": "brown-rice",
+            "grams": 60,
+            "minGrams": 30,
+            "maxGrams": 110,
+            "stepGrams": 5,
+            "vars": {
+              "prep": "Start the brown rice in the rice cooker first, with about 1.7 times its weight in water. It takes about 45 minutes, longer than the rest of the dish."
+            },
+            "minutes": 55
+          },
+          {
+            "ingredientId": "sweet-potato",
+            "grams": 200,
+            "minGrams": 100,
+            "maxGrams": 350,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Scrub the sweet potato, cut it into 3 cm chunks and steam or boil it for 12 to 15 minutes, until soft."
+            }
+          }
+        ]
+      },
+      {
+        "id": "topping",
+        "label": "Topping",
+        "required": false,
+        "options": [
+          {
+            "ingredientId": "greek-yoghurt",
+            "grams": 80,
+            "minGrams": 40,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {}
+          }
+        ]
+      }
+    ],
+    "fixed": [
+      {
+        "ingredientId": "cooking-oil",
+        "grams": 6,
+        "minGrams": 4,
+        "maxGrams": 12,
+        "stepGrams": 1,
+        "optional": false
+      },
+      {
+        "ingredientId": "onion",
+        "grams": 50,
+        "minGrams": 50,
+        "maxGrams": 50,
+        "stepGrams": 1,
+        "optional": false
+      },
+      {
+        "ingredientId": "garlic",
+        "grams": 6,
+        "minGrams": 6,
+        "maxGrams": 6,
+        "stepGrams": 1,
+        "optional": true
+      },
+      {
+        "ingredientId": "ginger",
+        "grams": 5,
+        "minGrams": 5,
+        "maxGrams": 5,
+        "stepGrams": 1,
+        "optional": false
+      },
+      {
+        "ingredientId": "curry-powder",
+        "grams": 5,
+        "minGrams": 5,
+        "maxGrams": 5,
+        "stepGrams": 1,
+        "optional": false
+      },
+      {
+        "ingredientId": "salt",
+        "grams": 1.2,
+        "minGrams": 1.2,
+        "maxGrams": 1.2,
+        "stepGrams": 1,
+        "optional": false
+      }
+    ],
+    "steps": [
+      {
+        "text": "{carb.prep}",
+        "minutes": 0
+      },
+      {
+        "text": "Chop the onion and tomato. Grate the ginger, and chop the garlic if using. Wash the spinach well.",
+        "minutes": 0
+      },
+      {
+        "text": "{protein.prep}",
+        "minutes": 0
+      },
+      {
+        "text": "Heat the oil in the pot over medium heat. Cook the onion for 5 minutes, until soft.",
+        "minutes": 5
+      },
+      {
+        "text": "Many curry powders contain mustard, so check the packet if you avoid it. Add the ginger, garlic and curry powder and stir for 1 minute.",
+        "minutes": 1
+      },
+      {
+        "text": "Add the tomato, salt and 100 ml water per portion. Cover and simmer for 5 minutes, until the tomato breaks down.",
+        "minutes": 5
+      },
+      {
+        "text": "Add the {protein}, cover and simmer for 15 minutes. Add a splash of water if it looks dry.",
+        "minutes": 15
+      },
+      {
+        "text": "Stir in the spinach and cook for 2 minutes, until wilted.",
+        "minutes": 2
+      },
+      {
+        "text": "{protein.done}",
+        "minutes": 0
+      },
+      {
+        "text": "Put portions for later into shallow boxes and chill them within 1 hour.",
+        "minutes": 0
+      },
+      {
+        "text": "Top with the {topping} just before eating. Do not heat or freeze it.",
+        "minutes": 0,
+        "when": {
+          "slot": "topping"
+        }
+      },
+      {
+        "text": "Serve with the {carb}.",
+        "minutes": 0
+      }
+    ],
+    "storage": {
+      "fridgeDays": 3,
+      "freezerMonths": 2,
+      "chillWithinMinutes": 60,
+      "reheat": "Reheat once only, to above 75°C all the way through. Bring sauces and soups to the boil.",
+      "notes": "Freeze the curry on cook day, without the yoghurt or sweet potato, and eat within 2 months. Tofu turns firmer and spongier after freezing. Keep rice in its own shallow box. Chill it within 1 hour and eat it within 24 hours, or freeze it on cook day."
+    },
+    "starters": [
+      {
+        "name": "Chickpea and spinach curry with rice",
+        "picks": {
+          "protein": "chickpeas",
+          "tomato": "tomato",
+          "spinach": "spinach",
+          "carb": "jasmine-rice",
+          "topping": "greek-yoghurt"
+        },
+        "testStatus": "not_kitchen_tested"
+      },
+      {
+        "name": "Lentil and spinach curry with sweet potato",
+        "picks": {
+          "protein": "lentils",
+          "tomato": "tomato",
+          "spinach": "spinach",
+          "carb": "sweet-potato"
+        },
+        "testStatus": "not_kitchen_tested"
+      },
+      {
+        "name": "Chicken and spinach curry with rice",
+        "picks": {
+          "protein": "chicken-breast",
+          "tomato": "tomato",
+          "spinach": "spinach",
+          "carb": "jasmine-rice"
+        },
+        "testStatus": "not_kitchen_tested"
+      }
+    ],
+    "references": [
+      {
+        "title": "Curried Chickpeas with Spinach (Budget Bytes)",
+        "url": "https://www.budgetbytes.com/curried-chickpeas-spinach"
+      },
+      {
+        "title": "Lentil Curry (RecipeTin Eats)",
+        "url": "https://www.recipetineats.com/lentil-curry-mega-flavour-lentil-recipe/comment-page-14/"
+      },
+      {
+        "title": "Cold food storage chart (FoodSafety.gov)",
+        "url": "https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts"
+      },
+      {
+        "title": "Good food safety practices (Singapore Food Agency)",
+        "url": "https://sfa.gov.sg/food-information/food-safety-education/good-food-safety-practices"
+      }
+    ]
+  },
+  {
+    "id": "ginger-soy-fish",
+    "name": "Ginger-soy {protein}",
+    "storageType": "cook-fresh",
+    "portionsMin": 1,
+    "portionsMax": 2,
+    "minutes": 35,
+    "equipment": [
+      "oven",
+      "tray",
+      "rice cooker or pot",
+      "hob"
+    ],
+    "testStatus": "not_kitchen_tested",
+    "slots": [
+      {
+        "id": "protein",
+        "label": "Fish",
+        "required": true,
+        "options": [
+          {
+            "ingredientId": "salmon-fillet",
+            "grams": 150,
+            "minGrams": 100,
+            "maxGrams": 230,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Check the salmon for bones and pat it dry. Wash the board, knife and your hands afterwards.",
+              "cook": "12 to 15 minutes",
+              "done": "Check that the thickest part is above 75°C, opaque and flakes easily."
+            }
+          },
+          {
+            "ingredientId": "mackerel",
+            "grams": 150,
+            "minGrams": 100,
+            "maxGrams": 230,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Check the mackerel for bones and pat it dry. Wash the board, knife and your hands afterwards.",
+              "cook": "10 to 14 minutes",
+              "done": "Check that the thickest part is above 75°C, opaque and flakes easily."
+            }
+          },
+          {
+            "ingredientId": "white-fish-fillet",
+            "grams": 150,
+            "minGrams": 100,
+            "maxGrams": 230,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Check the fish fillet for bones and pat it dry. Wash the board, knife and your hands afterwards.",
+              "cook": "10 to 14 minutes",
+              "done": "Check that the thickest part is above 75°C, opaque and flakes easily."
+            }
+          }
+        ]
+      },
+      {
+        "id": "vegetable",
+        "label": "Vegetable",
+        "required": true,
+        "options": [
+          {
+            "ingredientId": "broccoli",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Cut the broccoli into small florets."
+            }
+          },
+          {
+            "ingredientId": "french-beans",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Trim the French beans and cut them into 4 cm lengths."
+            }
+          },
+          {
+            "ingredientId": "chye-sim",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Wash the chye sim and cut it into 5 cm lengths."
+            }
+          },
+          {
+            "ingredientId": "kai-lan",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Wash the kai lan. Slice the thick stems thinly and cut the leaves into 5 cm lengths."
+            }
+          }
+        ]
+      },
+      {
+        "id": "carb",
+        "label": "Carb",
+        "required": true,
+        "options": [
+          {
+            "ingredientId": "jasmine-rice",
+            "grams": 60,
+            "minGrams": 30,
+            "maxGrams": 110,
+            "stepGrams": 5,
+            "vars": {
+              "prep": "Rinse the jasmine rice and start it in the rice cooker with about 1.2 times its weight in water."
+            }
+          },
+          {
+            "ingredientId": "brown-rice",
+            "grams": 60,
+            "minGrams": 30,
+            "maxGrams": 110,
+            "stepGrams": 5,
+            "vars": {
+              "prep": "Start the brown rice in the rice cooker first, with about 1.7 times its weight in water. It takes about 45 minutes, longer than the rest of the dish."
+            },
+            "minutes": 55
+          },
+          {
+            "ingredientId": "soba",
+            "grams": 60,
+            "minGrams": 30,
+            "maxGrams": 110,
+            "stepGrams": 5,
+            "vars": {
+              "prep": "Boil the soba following the packet time, then rinse in cold water and drain."
+            }
+          },
+          {
+            "ingredientId": "potato",
+            "grams": 200,
+            "minGrams": 100,
+            "maxGrams": 350,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Scrub the potato, cut it into 3 cm chunks and boil it for 12 to 15 minutes, until soft."
+            }
+          },
+          {
+            "ingredientId": "sweet-potato",
+            "grams": 200,
+            "minGrams": 100,
+            "maxGrams": 350,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Scrub the sweet potato, cut it into 3 cm chunks and steam or boil it for 12 to 15 minutes, until soft."
+            }
+          }
+        ]
+      },
+      {
+        "id": "garnish",
+        "label": "Garnish",
+        "required": false,
+        "options": [
+          {
+            "ingredientId": "spring-onion",
+            "grams": 10,
+            "minGrams": 5,
+            "maxGrams": 20,
+            "stepGrams": 5,
+            "vars": {}
+          }
+        ]
+      }
+    ],
+    "fixed": [
+      {
+        "ingredientId": "cooking-oil",
+        "grams": 3,
+        "minGrams": 2,
+        "maxGrams": 10,
+        "stepGrams": 1,
+        "optional": false
+      },
+      {
+        "ingredientId": "light-soy-sauce",
+        "grams": 10,
+        "minGrams": 10,
+        "maxGrams": 10,
+        "stepGrams": 1,
+        "optional": false
+      },
+      {
+        "ingredientId": "sugar",
+        "grams": 5,
+        "minGrams": 5,
+        "maxGrams": 5,
+        "stepGrams": 1,
+        "optional": false
+      },
+      {
+        "ingredientId": "ginger",
+        "grams": 5,
+        "minGrams": 5,
+        "maxGrams": 5,
+        "stepGrams": 1,
+        "optional": false
+      },
+      {
+        "ingredientId": "garlic",
+        "grams": 4,
+        "minGrams": 4,
+        "maxGrams": 4,
+        "stepGrams": 1,
+        "optional": true
+      }
+    ],
+    "steps": [
+      {
+        "text": "{carb.prep}",
+        "minutes": 0
+      },
+      {
+        "text": "Heat the oven to 200°C and line a tray.",
+        "minutes": 0
+      },
+      {
+        "text": "Grate the ginger, and crush the garlic if using. Mix them with the soy sauce, sugar and oil.",
+        "minutes": 0
+      },
+      {
+        "text": "{vegetable.prep}",
+        "minutes": 0
+      },
+      {
+        "text": "Slice the {garnish}.",
+        "minutes": 0,
+        "when": {
+          "slot": "garnish"
+        }
+      },
+      {
+        "text": "{protein.prep}",
+        "minutes": 0
+      },
+      {
+        "text": "Put the {protein} on the tray, skin side down if it has skin, and spoon over the sauce.",
+        "minutes": 0
+      },
+      {
+        "text": "Bake for {protein.cook}. A thick piece may need longer.",
+        "minutes": 0
+      },
+      {
+        "text": "{protein.done}",
+        "minutes": 0
+      },
+      {
+        "text": "While the fish bakes, boil or steam the {vegetable} until tender.",
+        "minutes": 0
+      },
+      {
+        "text": "Scatter over the {garnish}.",
+        "minutes": 0,
+        "when": {
+          "slot": "garnish"
+        }
+      },
+      {
+        "text": "Serve with the {vegetable} and {carb}.",
+        "minutes": 0
+      }
+    ],
+    "storage": {
+      "fridgeDays": 1,
+      "freezerMonths": null,
+      "chillWithinMinutes": 60,
+      "reheat": "Reheat once only, to above 75°C all the way through.",
+      "notes": "Best cooked fresh. You can mix the sauce a day ahead. Cook or freeze raw fish within 2 days of buying it. Chill leftovers within 1 hour. Keep rice in its own shallow box. Chill it within 1 hour and eat it within 24 hours, or freeze it on cook day."
+    },
+    "starters": [
+      {
+        "name": "Ginger-soy salmon with broccoli and rice",
+        "picks": {
+          "protein": "salmon-fillet",
+          "vegetable": "broccoli",
+          "carb": "jasmine-rice"
+        },
+        "testStatus": "not_kitchen_tested"
+      },
+      {
+        "name": "Ginger-soy white fish with French beans and potato",
+        "picks": {
+          "protein": "white-fish-fillet",
+          "vegetable": "french-beans",
+          "carb": "potato"
+        },
+        "testStatus": "not_kitchen_tested"
+      },
+      {
+        "name": "Ginger-soy mackerel soba with kai lan",
+        "picks": {
+          "protein": "mackerel",
+          "vegetable": "kai-lan",
+          "carb": "soba"
+        },
+        "testStatus": "not_kitchen_tested"
+      }
+    ],
+    "references": [
+      {
+        "title": "Honey Garlic Soy Glazed Salmon (Sally's Baking)",
+        "url": "https://sallysbakingaddiction.com/honey-garlic-salmon/"
+      },
+      {
+        "title": "Baked Ginger Salmon (Budget Bytes)",
+        "url": "https://www.budgetbytes.com/ginger-salmon/"
+      },
+      {
+        "title": "Cold food storage chart (FoodSafety.gov)",
+        "url": "https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts"
+      },
+      {
+        "title": "Good food safety practices (Singapore Food Agency)",
+        "url": "https://sfa.gov.sg/food-information/food-safety-education/good-food-safety-practices"
+      }
+    ]
+  },
+  {
+    "id": "egg-fried-rice",
+    "name": "Egg fried rice",
+    "storageType": "cook-fresh",
+    "portionsMin": 1,
+    "portionsMax": 2,
+    "minutes": 20,
+    "equipment": [
+      "hob",
+      "wok or wide pan",
+      "rice cooker or pot"
+    ],
+    "testStatus": "not_kitchen_tested",
+    "planAhead": "Cook and chill the rice the day before.",
+    "slots": [
+      {
+        "id": "egg",
+        "label": "Eggs",
+        "required": true,
+        "options": [
+          {
+            "ingredientId": "eggs",
+            "grams": 100,
+            "minGrams": 50,
+            "maxGrams": 200,
+            "stepGrams": 50,
+            "vars": {}
+          }
+        ]
+      },
+      {
+        "id": "protein",
+        "label": "Extra protein",
+        "required": false,
+        "options": [
+          {
+            "ingredientId": "prawns",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Devein the prawns and pat them dry. Wash the board, knife and your hands afterwards.",
+              "cook": "2 to 3 minutes",
+              "done": "Check that the prawns are above 75°C, pink and firm throughout."
+            }
+          },
+          {
+            "ingredientId": "chicken-breast",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Cut the chicken breast into 1 cm pieces. Wash the board, knife and your hands afterwards.",
+              "cook": "4 to 5 minutes",
+              "done": "Check that the thickest piece of chicken is above 75°C, with no pink left."
+            }
+          },
+          {
+            "ingredientId": "chicken-thigh",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Cut the chicken thigh into 1 cm pieces. Wash the board, knife and your hands afterwards.",
+              "cook": "5 to 6 minutes",
+              "done": "Check that the thickest piece of chicken is above 75°C, with no pink left."
+            }
+          },
+          {
+            "ingredientId": "lean-pork",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Cut the lean pork into 1 cm pieces. Wash the board, knife and your hands afterwards.",
+              "cook": "4 to 5 minutes",
+              "done": "Check that the pork is above 75°C, with no pink left."
+            }
+          },
+          {
+            "ingredientId": "firm-tofu",
+            "grams": 120,
+            "minGrams": 80,
+            "maxGrams": 250,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Pat the firm tofu dry and cut it into 2 cm cubes. Brands vary a lot, so check the packet for its calories.",
+              "cook": "6 to 8 minutes, turning gently",
+              "done": "Check that the tofu is steaming hot all the way through."
+            }
+          }
+        ]
+      },
+      {
+        "id": "vegetable",
+        "label": "Vegetable",
+        "required": true,
+        "options": [
+          {
+            "ingredientId": "mixed-vegetables",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Boil the frozen vegetables following the packet time, then drain well."
+            }
+          },
+          {
+            "ingredientId": "carrot",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Peel the carrot and dice it small."
+            }
+          },
+          {
+            "ingredientId": "french-beans",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Trim the French beans, cut them into 1 cm pieces, boil them for 5 minutes, then drain well."
+            }
+          },
+          {
+            "ingredientId": "cabbage",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Shred the cabbage finely."
+            }
+          },
+          {
+            "ingredientId": "capsicum",
+            "grams": 100,
+            "minGrams": 60,
+            "maxGrams": 200,
+            "stepGrams": 10,
+            "vars": {
+              "prep": "Deseed and dice the capsicum."
+            }
+          }
+        ]
+      },
+      {
+        "id": "carb",
+        "label": "Rice",
+        "required": true,
+        "options": [
+          {
+            "ingredientId": "jasmine-rice",
+            "grams": 65,
+            "minGrams": 40,
+            "maxGrams": 110,
+            "stepGrams": 5,
+            "vars": {
+              "prep": "The grams are for dry rice, weighed before cooking. Each portion uses all the rice cooked from that amount. Cook the jasmine rice the day before with about 1.2 times its weight in water. Spread it in a shallow box, chill it within 1 hour and use it within 24 hours."
+            }
+          },
+          {
+            "ingredientId": "brown-rice",
+            "grams": 65,
+            "minGrams": 40,
+            "maxGrams": 110,
+            "stepGrams": 5,
+            "vars": {
+              "prep": "The grams are for dry rice, weighed before cooking. Each portion uses all the rice cooked from that amount. Cook the brown rice the day before with about 1.7 times its weight in water. Spread it in a shallow box, chill it within 1 hour and use it within 24 hours."
+            }
+          }
+        ]
+      },
+      {
+        "id": "garnish",
+        "label": "Garnish",
+        "required": false,
+        "options": [
+          {
+            "ingredientId": "spring-onion",
+            "grams": 10,
+            "minGrams": 5,
+            "maxGrams": 20,
+            "stepGrams": 5,
+            "vars": {}
+          }
+        ]
+      }
+    ],
+    "fixed": [
+      {
+        "ingredientId": "cooking-oil",
+        "grams": 8,
+        "minGrams": 5,
+        "maxGrams": 14,
+        "stepGrams": 1,
+        "optional": false
+      },
+      {
+        "ingredientId": "onion",
+        "grams": 30,
+        "minGrams": 30,
+        "maxGrams": 30,
+        "stepGrams": 1,
+        "optional": false
+      },
+      {
+        "ingredientId": "garlic",
+        "grams": 4,
+        "minGrams": 4,
+        "maxGrams": 4,
+        "stepGrams": 1,
+        "optional": true
+      },
+      {
+        "ingredientId": "oyster-sauce",
+        "grams": 10,
+        "minGrams": 10,
+        "maxGrams": 10,
+        "stepGrams": 1,
+        "optional": false
+      },
+      {
+        "ingredientId": "light-soy-sauce",
+        "grams": 5,
+        "minGrams": 5,
+        "maxGrams": 5,
+        "stepGrams": 1,
+        "optional": false
+      }
+    ],
+    "steps": [
+      {
+        "text": "{carb.prep}",
+        "minutes": 0
+      },
+      {
+        "text": "Chop the onion, and the garlic if using. Mix the oyster sauce and soy sauce.",
+        "minutes": 0
+      },
+      {
+        "text": "{vegetable.prep}",
+        "minutes": 0
+      },
+      {
+        "text": "Slice the {garnish}.",
+        "minutes": 0,
+        "when": {
+          "slot": "garnish"
+        }
+      },
+      {
+        "text": "{protein.prep}",
+        "minutes": 0,
+        "when": {
+          "slot": "protein"
+        }
+      },
+      {
+        "text": "Beat the eggs. Wash your hands afterwards.",
+        "minutes": 0
+      },
+      {
+        "text": "Heat half the oil in the wok over high heat. Fry the {protein} for {protein.cook}, then take it out.",
+        "minutes": 0,
+        "when": {
+          "slot": "protein"
+        }
+      },
+      {
+        "text": "{protein.done}",
+        "minutes": 0,
+        "when": {
+          "slot": "protein"
+        }
+      },
+      {
+        "text": "Heat the rest of the oil. Fry the onion, garlic and {vegetable} for 3 minutes.",
+        "minutes": 3
+      },
+      {
+        "text": "Push everything to one side. Scramble the eggs in the space until fully set.",
+        "minutes": 1
+      },
+      {
+        "text": "Add the cold rice and sauce. Toss for 3 to 4 minutes, until the rice is steaming hot and above 75°C.",
+        "minutes": 4
+      },
+      {
+        "text": "Return the {protein} and toss for 1 minute.",
+        "minutes": 1,
+        "when": {
+          "slot": "protein"
+        }
+      },
+      {
+        "text": "Scatter over the {garnish}.",
+        "minutes": 0,
+        "when": {
+          "slot": "garnish"
+        }
+      },
+      {
+        "text": "Serve at once.",
+        "minutes": 0
+      }
+    ],
+    "storage": {
+      "fridgeDays": 0,
+      "freezerMonths": null,
+      "chillWithinMinutes": 60,
+      "reheat": "Do not store or reheat this dish.",
+      "notes": "The rice has already been cooked and chilled once, so eat this dish at once and do not keep leftovers. Total time does not include cooking the rice the day before."
+    },
+    "starters": [
+      {
+        "name": "Egg fried rice with mixed vegetables",
+        "picks": {
+          "egg": "eggs",
+          "vegetable": "mixed-vegetables",
+          "carb": "jasmine-rice"
+        },
+        "testStatus": "not_kitchen_tested"
+      },
+      {
+        "name": "Prawn egg fried rice",
+        "picks": {
+          "egg": "eggs",
+          "protein": "prawns",
+          "vegetable": "mixed-vegetables",
+          "carb": "jasmine-rice"
+        },
+        "testStatus": "not_kitchen_tested"
+      },
+      {
+        "name": "Chicken and cabbage egg fried rice",
+        "picks": {
+          "egg": "eggs",
+          "protein": "chicken-breast",
+          "vegetable": "cabbage",
+          "carb": "jasmine-rice"
+        },
+        "testStatus": "not_kitchen_tested"
+      }
+    ],
+    "references": [
+      {
+        "title": "Egg Fried Rice (RecipeTin Eats)",
+        "url": "https://www.recipetineats.com/egg-fried-rice/comment-page-20/"
+      },
+      {
+        "title": "Cold food storage chart (FoodSafety.gov)",
+        "url": "https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts"
+      },
+      {
+        "title": "Good food safety practices (Singapore Food Agency)",
+        "url": "https://sfa.gov.sg/food-information/food-safety-education/good-food-safety-practices"
+      }
+    ]
+  }
+]
