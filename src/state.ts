@@ -6,6 +6,7 @@ import { ACTIVE_RANKINGS } from './engine/rankings'
 import { checkTargets } from './engine/rules'
 import type { Line, Targets } from './engine/types'
 import { currentFingerprint, type CookedVersion, type Outcome } from './engine/verify'
+import { entriesOf, type Entries } from './sync/merge'
 
 export interface Meal extends CookedVersion {
   uid: string
@@ -16,7 +17,7 @@ export interface Cooked extends Outcome {
   date: string
 }
 
-/** Everything the app remembers. It stays in this browser and is never sent anywhere. */
+/** Everything the app remembers. It stays in this browser unless the person signs in. */
 export interface State {
   fridge: FridgeItem[]
   targets: Targets
@@ -29,6 +30,10 @@ export interface State {
   cooked: Cooked[]
   /** True once numbers and foods to avoid have been seen. */
   setUp: boolean
+  /** True on a new device whose account doesn't hold the avoid list, until the person has looked at it. */
+  askAvoid: boolean
+  /** What this device and the account last agreed on. Null when not signed in. */
+  sync: { userId: string; email: string; base: Entries; avoid: string[] | null } | null
 }
 
 export const EMPTY: State = {
@@ -41,6 +46,8 @@ export const EMPTY: State = {
   meals: [],
   cooked: [],
   setUp: false,
+  askAvoid: false,
+  sync: null,
 }
 
 const KEY = 'fridge-app-v1'
@@ -109,7 +116,15 @@ export function readState(json: string | null): State {
       return [{ ...version, uid: String(c.uid ?? newId()), portions: c.portions, date: c.date, worked: typeof c.worked === 'boolean' ? c.worked : null, note: typeof c.note === 'string' ? c.note.slice(0, 300) : '' }]
     }),
     setUp: raw.setUp === true,
+    askAvoid: raw.askAvoid === true,
+    sync: readSync(raw.sync),
   }
+}
+
+function readSync(raw: unknown): State['sync'] {
+  if (!isRaw(raw) || typeof raw.userId !== 'string') return null
+  const base = readState(JSON.stringify({ ...(isRaw(raw.base) ? raw.base : {}), avoid: raw.avoid, sync: null }))
+  return { userId: raw.userId, email: String(raw.email ?? ''), base: entriesOf(base), avoid: Array.isArray(raw.avoid) ? base.avoid : null }
 }
 
 /** Storage can be blocked, for example in private browsing. The app then works for one visit. */
