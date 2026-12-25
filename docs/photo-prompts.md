@@ -7,6 +7,7 @@ Prompts for the recipe photos, one per meal. Paste a prompt into an image tool, 
 - Folder: `src/photos/`
 - Name: `<recipe id>-<number>.webp`. The number is 1, 2 or 3: the meal's place in the recipe's `starters` list. `.jpg` and `.png` work too.
 - Shape: vertical, 4:5, about 1,200 pixels wide, under 300 KB, with the bowl in the middle.
+- Alt text: add one line for the photo in `src/photos/alt.json`, saying what the photo shows. `npm test` fails without it.
 - The welcome screen uses `src/photos/welcome.webp`, if it exists.
 
 A photo appears only for that exact meal. If someone swaps an ingredient, the app shows "Photo to come". Beside each photo the app says "AI-generated image. Your dish may look different."

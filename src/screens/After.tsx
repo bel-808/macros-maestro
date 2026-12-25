@@ -3,7 +3,8 @@ import { findRecipe } from '../engine/data'
 import { mealName } from '../engine/method'
 import { shareText } from '../engine/verify'
 import type { Cooked } from '../state'
-import { Foot, Photo, Title } from '../ui/bits'
+import { photoOf } from '../photos'
+import { AI_PHOTO, Foot, Photo, Title } from '../ui/bits'
 import type { ScreenProps } from './shared'
 
 interface Props extends ScreenProps {
@@ -31,6 +32,7 @@ export function Done({ state, update, go, record, onUndo }: Props & { onUndo?: (
           <button className="second" onClick={() => answer(true)}>Yes</button>
           <button className="second" onClick={() => answer(false)}>Needs a fix</button>
         </div>
+        {photoOf(record) && <p className="ai">{AI_PHOTO}</p>}
       </div>
       <Foot><button className="cta" onClick={() => go('list')}>Skip</button></Foot>
     </>

@@ -25,10 +25,10 @@ export function Foot({ children }: { children: ReactNode }) {
 
 /** The photo of one exact meal, or a clean empty state until that photo exists. */
 export function Photo({ meal, className = '' }: { meal: Pick<Version, 'recipeId' | 'picks'>; className?: string }) {
-  const url = photoOf(meal)
+  const photo = photoOf(meal)
   return (
-    <span className={`photo ${className} ${url ? '' : 'none'}`}>
-      {url ? <img src={url} alt="" /> : 'Photo to come'}
+    <span className={`photo ${className} ${photo ? '' : 'none'}`}>
+      {photo ? <img src={photo.url} alt={photo.alt} loading="lazy" decoding="async" /> : 'Photo to come'}
     </span>
   )
 }
